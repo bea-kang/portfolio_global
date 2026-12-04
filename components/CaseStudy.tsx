@@ -1,4 +1,5 @@
 import { RichText } from "@/components/RichText";
+import { StatValue } from "@/components/StatValue";
 
 export function CaseStudyHeader({
   eyebrow,
@@ -19,7 +20,13 @@ export function CaseStudyHeader({
       <p className="text-xs font-medium uppercase tracking-wider text-neutral-400">
         {eyebrow}
       </p>
-      <h1 className="mt-4 text-4xl font-bold tracking-tight sm:text-5xl">
+      {/* Shares a view-transition name with the project title on the home
+          page, so following a project link grows that title into this
+          heading (see MorphLink). */}
+      <h1
+        data-case-title
+        className="mt-4 w-fit text-4xl font-bold tracking-tight [view-transition-name:case-title] sm:text-5xl"
+      >
         {title}
       </h1>
       <p className="mt-4 text-sm text-neutral-400">{meta}</p>
@@ -114,20 +121,25 @@ export function StatGrid({
   return (
     <dl
       className={
-        asText ? "space-y-4" : "grid grid-cols-2 gap-6 sm:grid-cols-3"
+        asText ? "space-y-4" : "grid grid-cols-2 gap-3 sm:grid-cols-3"
       }
     >
       {stats.map((stat) => (
-        <div key={stat.label}>
+        // Number stats sit in small tiles, after Family's landing cards;
+        // their figures count up on first view (see StatValue).
+        <div
+          key={stat.label}
+          className={asText ? "" : "rounded-2xl bg-black/[0.03] p-4 sm:p-5"}
+        >
           <dt className="text-sm text-neutral-500">{stat.label}</dt>
           <dd
             className={
               asText
                 ? "mt-1 text-[17px] leading-relaxed text-neutral-800"
-                : "mt-1 text-2xl font-semibold tracking-tight"
+                : "mt-2 text-2xl font-semibold tracking-tight"
             }
           >
-            {stat.value}
+            {asText ? stat.value : <StatValue value={stat.value} />}
           </dd>
         </div>
       ))}
@@ -225,11 +237,14 @@ export function LiveGallery({
 }) {
   return (
     <div className="mx-auto max-w-4xl px-6 py-6">
-      <div className="grid gap-4 sm:grid-cols-3">
+      {/* Three across from `sm`. Narrower, stacking them full width made
+          ~1,600px of banners in a row, so they scroll sideways instead,
+          with the next one peeking in. */}
+      <div className="-mx-6 flex snap-x snap-mandatory scroll-px-6 gap-3 overflow-x-auto px-6 [scrollbar-width:none] [&::-webkit-scrollbar]:hidden sm:mx-0 sm:grid sm:grid-cols-3 sm:gap-4 sm:overflow-visible sm:px-0">
         {images.map((img) => (
           <div
             key={img.src}
-            className="overflow-hidden rounded-2xl border border-neutral-200"
+            className="w-[72%] max-w-[18rem] shrink-0 snap-start overflow-hidden rounded-2xl border border-neutral-200 sm:w-auto sm:max-w-none"
           >
             {/* eslint-disable-next-line @next/next/no-img-element -- see Shot above */}
             <img src={img.src} alt={img.alt} className="block h-auto w-full" />
@@ -281,16 +296,23 @@ export function CaseVideo({ video }: { video: { src: string; caption?: string } 
 
 export function RefShots({
   shots,
+  compact = false,
 }: {
   shots: { src: string; alt: string; caption?: string }[];
+  /** For phone-width UI captures: at full column width their text renders
+   * larger than the body copy, so they pair up in a narrower block (one
+   * per row on phones, capped near a phone's own width) with tops aligned. */
+  compact?: boolean;
 }) {
   return (
     <div className="mx-auto max-w-4xl px-6 py-4">
       <div
         className={
-          shots.length === 1
-            ? "mx-auto max-w-2xl"
-            : "grid gap-4 sm:grid-cols-2 print:grid-cols-1"
+          compact
+            ? "mx-auto grid max-w-[18rem] items-start gap-4 sm:max-w-xl sm:grid-cols-2 print:grid-cols-1"
+            : shots.length === 1
+              ? "mx-auto max-w-2xl"
+              : "grid gap-4 sm:grid-cols-2 print:grid-cols-1"
         }
       >
         {shots.map((shot) => (

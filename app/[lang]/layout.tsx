@@ -1,22 +1,19 @@
 import type { Metadata } from "next";
-import { Geist, Geist_Mono } from "next/font/google";
+import { Inter } from "next/font/google";
 import Link from "next/link";
 import Script from "next/script";
 import { notFound } from "next/navigation";
 import { LanguageSwitcher } from "@/components/LanguageSwitcher";
+import { MobileMenu } from "@/components/MobileMenu";
 import { Nav } from "@/components/Nav";
 import { CF_BEACON_TOKEN } from "@/lib/analytics";
 import { isLocale, locales, type Locale } from "@/lib/i18n";
 import { EMAIL, LINKEDIN_LABEL, LINKEDIN_URL } from "@/lib/profile";
 import "../globals.css";
 
-const geistSans = Geist({
-  variable: "--font-geist-sans",
-  subsets: ["latin"],
-});
-
-const geistMono = Geist_Mono({
-  variable: "--font-geist-mono",
+// Variable font, so in-between weights like 460 render as drawn.
+const inter = Inter({
+  variable: "--font-inter",
   subsets: ["latin"],
 });
 
@@ -51,23 +48,25 @@ export default async function RootLayout({
   return (
     <html
       lang={lang}
-      className={`${geistSans.variable} ${geistMono.variable} h-full antialiased`}
+      className={`${inter.variable} h-full antialiased`}
     >
-      <body className="min-h-full flex flex-col bg-white text-neutral-950">
-        <header className="sticky top-0 z-40 border-b border-neutral-200 bg-white/90 backdrop-blur">
+      <body className="min-h-full flex flex-col bg-background text-foreground">
+        {/* No rule under the bar: content fades out beneath it instead. */}
+        <header className="sticky top-0 z-40 bg-gradient-to-b from-background from-55% to-background/0">
           <div className="mx-auto flex max-w-5xl items-center justify-between gap-4 px-6 py-4">
             <Link href={`/${lang}`} className="text-sm font-semibold tracking-tight">
               {lang === "ko" ? "강예빈" : "Yebeen (Bea) Kang"}
             </Link>
-            <div className="flex items-center gap-6">
+            <div className="flex items-center gap-4 sm:gap-6">
               <Nav lang={lang} />
               <LanguageSwitcher current={lang} />
+              <MobileMenu lang={lang} />
             </div>
           </div>
         </header>
         <main className="flex-1">{children}</main>
-        <footer className="border-t border-neutral-200">
-          <div className="mx-auto flex max-w-5xl flex-col gap-2 px-6 py-10 text-sm text-neutral-500 sm:flex-row sm:items-center sm:justify-between">
+        <footer>
+          <div className="mx-auto flex max-w-5xl flex-col gap-2 px-6 py-10 text-xs text-soft sm:flex-row sm:items-center sm:justify-between">
             <span>
               © {new Date().getFullYear()}{" "}
               {lang === "ko" ? "강예빈" : "Yebeen (Bea) Kang"}
@@ -75,7 +74,7 @@ export default async function RootLayout({
             <div className="flex flex-wrap items-center gap-x-5 gap-y-1">
               <a
                 href={`mailto:${EMAIL}`}
-                className="transition-colors hover:text-neutral-950"
+                className="transition-colors hover:text-foreground"
               >
                 {EMAIL}
               </a>
@@ -83,7 +82,7 @@ export default async function RootLayout({
                 href={LINKEDIN_URL}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="transition-colors hover:text-neutral-950"
+                className="transition-colors hover:text-foreground"
               >
                 {LINKEDIN_LABEL} ↗
               </a>

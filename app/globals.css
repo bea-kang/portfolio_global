@@ -1,21 +1,111 @@
 @import "tailwindcss";
 
+/* Tone after benji.org: an off-white page, near-black text, and greys
+   made from black at fixed opacities so they sit evenly on the page. */
 :root {
-  --background: #ffffff;
-  --foreground: #0a0a0a;
+  --background: #fdfdfc;
+  --foreground: #111111;
+  /* Hangul strokes are thinner than Inter's, so the grey sits darker
+     than benji.org's 0.4 to stay readable. */
+  --soft: rgba(0, 0, 0, 0.52);
+  --hairline: #f2f2f2;
 }
 
 @theme inline {
   --color-background: var(--background);
   --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
+  --color-soft: var(--soft);
+  --color-hairline: var(--hairline);
+  --font-sans: var(--font-inter);
+  --font-mono: "SF Mono", ui-monospace, Menlo, monospace;
 }
 
 body {
   background: var(--background);
   color: var(--foreground);
-  font-family: var(--font-sans), Arial, Helvetica, sans-serif;
+  /* Inter has no Hangul; Korean falls through to the system font. */
+  font-family: var(--font-sans), system-ui, -apple-system, "Apple SD Gothic Neo",
+    "Noto Sans KR", sans-serif;
+  letter-spacing: -0.005em;
+}
+
+::selection {
+  color: var(--foreground);
+  background: #ededed;
+}
+
+/* Inline link: a 1px grey rule under the text that darkens on hover,
+   instead of a full-strength underline. */
+.quiet-link {
+  position: relative;
+  color: inherit;
+}
+.quiet-link::after {
+  content: "";
+  pointer-events: none;
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: -1px;
+  height: 1px;
+  border-radius: 2px;
+  background: #d9d9d9;
+  transition: background 0.2s;
+}
+.quiet-link:hover::after {
+  background: #666;
+}
+
+/* Row lists: hovering the list fades every row but the one under the
+   pointer, so the eye lands on it without a box or a colour change. */
+.row-fade {
+  transition: opacity 0.14s;
+}
+.row-list:hover .row-fade {
+  opacity: 0.3;
+}
+.row-list .row:hover .row-fade,
+.row-list .row:focus-visible .row-fade {
+  opacity: 1;
+}
+.row-arrow {
+  display: inline-block;
+  opacity: 0;
+  transition: opacity 0.14s, transform 0.14s;
+}
+.row:hover .row-arrow {
+  opacity: 1;
+  transform: translateX(0.25rem);
+}
+
+/* Home sections arrive one after another on load. */
+@keyframes stagger-in {
+  from {
+    opacity: 0;
+    transform: translateY(6px);
+    filter: blur(2px);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+    filter: none;
+  }
+}
+.stagger > * {
+  animation: stagger-in 0.5s ease both;
+}
+.stagger > :nth-child(2) { animation-delay: 0.05s; }
+.stagger > :nth-child(3) { animation-delay: 0.1s; }
+.stagger > :nth-child(4) { animation-delay: 0.15s; }
+.stagger > :nth-child(5) { animation-delay: 0.2s; }
+.stagger > :nth-child(6) { animation-delay: 0.25s; }
+.stagger > :nth-child(7) { animation-delay: 0.3s; }
+.stagger > :nth-child(n + 8) { animation-delay: 0.35s; }
+
+@media (prefers-reduced-motion: reduce) {
+  .stagger > * {
+    animation: none;
+  }
 }
 
 /* Korean wraps character by character by default, which splits words
@@ -56,4 +146,50 @@ body {
 @page {
   size: A4;
   margin: 14mm 8mm;
+}
+
+/* TextMorph: a character that changes slides up into place. Characters
+   shared with the previous text are not re-mounted, so they don't move. */
+@keyframes morph-in {
+  from {
+    opacity: 0;
+    transform: translateY(0.35em);
+    filter: blur(2px);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+    filter: none;
+  }
+}
+.morph-char {
+  display: inline-block;
+  white-space: pre;
+  animation: morph-in 0.35s cubic-bezier(0.19, 1, 0.22, 1) both;
+}
+
+/* Home → case study: the project title carries over between pages and
+   grows into the case study heading (see MorphLink). */
+::view-transition-group(case-title) {
+  animation-duration: 0.5s;
+  animation-timing-function: cubic-bezier(0.19, 1, 0.22, 1);
+}
+::view-transition-old(case-title),
+::view-transition-new(case-title) {
+  /* Keep the text's proportions while the box resizes, instead of
+     stretching it. */
+  height: 100%;
+  width: auto;
+  object-fit: none;
+  object-position: left top;
+}
+::view-transition-old(root),
+::view-transition-new(root) {
+  animation-duration: 0.25s;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .morph-char {
+    animation: none;
+  }
 }

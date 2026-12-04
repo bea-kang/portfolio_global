@@ -69,7 +69,7 @@ export default async function PiyonnaPage({
               />
             )}
             <Section title={section.title} blocks={flow} />
-            {shots.length > 0 && <RefShots shots={shots} />}
+            {shots.length > 0 && <RefShots shots={shots} compact />}
           </div>
         );
       })}
