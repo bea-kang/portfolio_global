@@ -67,6 +67,15 @@ body {
   color: var(--foreground);
 }
 
+/* Highlighter on the lower half of the text, in pale grey rather than
+   yellow, so a phrase is marked without pulling the eye. */
+.soft-mark {
+  background: linear-gradient(transparent 58%, rgba(0, 0, 0, 0.07) 58%);
+  padding: 0 1px;
+  box-decoration-break: clone;
+  -webkit-box-decoration-break: clone;
+}
+
 /* Row lists: hovering the list fades every row but the one under the
    pointer, so the eye lands on it without a box or a colour change. */
 .row-fade {

@@ -164,14 +164,18 @@ export default async function Home({
                 <p key={line}>{line}</p>
               ))}
             </div>
-            <div className="grid gap-6 pt-6 sm:grid-cols-2">
+            {/* Strengths read as a quiet follow-on to the pitch, not a
+                second headline: one column, regular weight, the claim marked
+                with a pale grey highlighter and its proof in grey beside it. */}
+            <div className="space-y-1.5 pt-5 text-sm leading-[22px]">
               {t.competencies.map((c) => (
-                <div key={c.title}>
-                  <p className="font-medium">{c.title}</p>
-                  <p className="mt-1 text-soft">
+                <p key={c.title}>
+                  <span className="soft-mark">{c.title}</span>
+                  <span className="text-soft">
+                    {" — "}
                     <RichText text={c.body} />
-                  </p>
-                </div>
+                  </span>
+                </p>
               ))}
             </div>
           </div>
