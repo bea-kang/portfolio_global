@@ -55,6 +55,17 @@ body {
 .quiet-link:hover::after {
   background: #666;
 }
+/* Softer variant for secondary links (the home contact block): a fainter
+   rule, and the text itself darkens on hover along with it. */
+.quiet-link--soft {
+  transition: color 0.2s;
+}
+.quiet-link--soft::after {
+  background: #ebebeb;
+}
+.quiet-link--soft:hover {
+  color: var(--foreground);
+}
 
 /* Row lists: hovering the list fades every row but the one under the
    pointer, so the eye lands on it without a box or a colour change. */

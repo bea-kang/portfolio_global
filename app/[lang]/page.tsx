@@ -136,17 +136,22 @@ export default async function Home({
           <header>
             <h1 className="text-xl font-semibold tracking-tight">{t.name}</h1>
             <p className="mt-0.5 text-soft">{t.eyebrow}</p>
-            <p className="mt-4">{city}</p>
-            <p className="text-soft">{relocation}</p>
-            <p className="mt-4 flex flex-col items-start gap-1">
-              <a href={`mailto:${EMAIL}`} className="quiet-link">
+            {/* Where and how to reach me sit a step below the name: grey,
+                smaller, links that only darken on hover. They're there when
+                someone looks for them, without competing with the pitch. */}
+            <div className="mt-4 text-sm leading-[22px] text-soft">
+              <p>{city}</p>
+              <p>{relocation}</p>
+            </div>
+            <p className="mt-3 flex flex-col items-start gap-1 text-sm text-soft">
+              <a href={`mailto:${EMAIL}`} className="quiet-link quiet-link--soft">
                 {EMAIL}
               </a>
               <a
                 href={LINKEDIN_URL}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="quiet-link"
+                className="quiet-link quiet-link--soft"
               >
                 {LINKEDIN_LABEL}
               </a>
