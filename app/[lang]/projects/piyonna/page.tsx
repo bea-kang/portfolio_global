@@ -4,6 +4,7 @@ import {
   CaseStudyHeader,
   Lesson,
   LiveGallery,
+  RefShots,
   Section,
   type SectionBlock,
 } from "@/components/CaseStudy";
@@ -51,8 +52,11 @@ export default async function PiyonnaPage({
 
       {t.sections.map((section) => {
         const hasGallery = section.blocks.some((b) => "gallery" in b);
+        const shots = section.blocks.flatMap((b) =>
+          "shots" in b ? b.shots : [],
+        );
         const flow = section.blocks.filter(
-          (b): b is SectionBlock => !("gallery" in b),
+          (b): b is SectionBlock => !("gallery" in b) && !("shots" in b),
         );
 
         return (
@@ -65,6 +69,7 @@ export default async function PiyonnaPage({
               />
             )}
             <Section title={section.title} blocks={flow} />
+            {shots.length > 0 && <RefShots shots={shots} />}
           </div>
         );
       })}

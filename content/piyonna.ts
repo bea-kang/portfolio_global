@@ -1,11 +1,15 @@
 import type { Locale } from "@/lib/i18n";
 import type { BulletItem } from "@/components/CaseStudy";
 
-/** `gallery` puts the live-storefront images above that section. */
+export type PiyonnaShot = { src: string; alt: string; caption?: string };
+
+/** `gallery` puts the live-storefront images above that section; `shots`
+ * puts design screenshots below it. */
 export type PiyonnaBlock =
   | { p: string }
   | { ul: BulletItem[] }
-  | { gallery: true };
+  | { gallery: true }
+  | { shots: PiyonnaShot[] };
 
 export type PiyonnaSection = { title: string; blocks: PiyonnaBlock[] };
 
@@ -69,6 +73,20 @@ export const piyonna: Record<Locale, PiyonnaContent> = {
                 sub: [
                   "Shoppers were price-sensitive: the products already cost more than local ones before shipping was added. The strategy was to land a selling price below competitors.",
                 ],
+              },
+            ],
+          },
+          {
+            shots: [
+              {
+                src: "/images/piyonna/pdp-reviews.jpg",
+                alt: "Piyonna product page review area: AI summary of Korean buyers' reviews, review photos, and a review from a Korean buyer",
+                caption: "Reviews: an AI summary of Korean buyers' reviews, up front",
+              },
+              {
+                src: "/images/piyonna/pdp-price.jpg",
+                alt: "Piyonna product page price area: Piyonna's price compared with other French and international sites",
+                caption: "Price: Piyonna against other French and international sites",
               },
             ],
           },
@@ -161,6 +179,20 @@ export const piyonna: Record<Locale, PiyonnaContent> = {
                 sub: [
                   "현지 상품 대비 비싼 가격과 배송비로 가격 민감도가 높았습니다. 경쟁사 대비 저렴한 판매가를 만드는 전략을 취했습니다.",
                 ],
+              },
+            ],
+          },
+          {
+            shots: [
+              {
+                src: "/images/piyonna/pdp-reviews.jpg",
+                alt: "피어나 PDP 리뷰 영역: 한국 구매자 리뷰 AI 요약, 리뷰 사진, 한국 구매자 리뷰",
+                caption: "리뷰 영역: 한국 구매자 리뷰를 AI로 요약해 상단에 노출",
+              },
+              {
+                src: "/images/piyonna/pdp-price.jpg",
+                alt: "피어나 PDP 가격 영역: 피어나와 프랑스·해외 타 사이트 판매가 비교",
+                caption: "가격 영역: 프랑스·해외 타 사이트 대비 판매가 비교",
               },
             ],
           },
