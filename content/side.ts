@@ -46,6 +46,37 @@ export const sideCases: Record<Locale, ZigzagCase[]> = {
     },
     {
       number: "02",
+      title: "K-lash Canada Market Test",
+      period: "Dec 2026–Present",
+      background: [
+        "While staying in Vancouver, I noticed new shops focused entirely on Korean products opening around me. I felt how visible Korean beauty had become in the North American market.",
+        "I was curious whether that interest extended to Korean lash styles, a category I personally care about. I also saw hands-on marketing as an experience gap in my PM toolkit.",
+        "Before investing in a physical product, I wanted to test whether a K-beauty-inspired lash concept could earn awareness and follow interest in Canada. This is an early market test, not a product launch.",
+      ],
+      action: [
+        "**1. Content plan:** prepared a five-day Instagram plan around eye-focused AI-generated concepts across Cat-Eye, Fairy, and Doll styles. I varied model appearance and eyes-open or eyes-closed views; six feed posts were live at the first review.",
+        "**2. First ad:** tracked the initial two-day campaign while it was still running. At the snapshot, CA$7.12 of the CA$30 budget had been spent, reaching 698 people and generating 759 views and 85 profile visits at CA$0.08 per visit.",
+        "**3. Audience learning:** the snapshot showed 65.2% male reach. I plan to compare a women-focused Canadian audience using the same creative after the current campaign ends, so the next read isolates the audience effect.",
+        "**4. Evaluation workflow:** I am using the account for hands-on marketing practice and to collect signals for a creative evaluation model. Once the SaaS workflow is ready, I plan to use the model to produce and compare multiple creative variants and scale effective patterns.",
+      ],
+      results: [
+        { label: "Ad spend at snapshot", value: "CA$7.12 / CA$30" },
+        { label: "Profile visits", value: "85 · CA$0.08 each" },
+      ],
+      resultsNote: "The campaign was still running when captured. Profile visits and follows are early signals; purchase intent and sales have not been confirmed.",
+      lesson: [
+        "One test cannot prove market demand. I separate awareness, profile visits, follows, and purchase intent rather than treating them as the same signal. The male-heavy delivery also reminded me to test the audience deliberately. The next step is to improve the creative evaluator, then connect it to SaaS-assisted generation when that workflow is ready.",
+      ],
+      media: [
+        {
+          src: "/images/side/klash-market-test-strip.webp",
+          alt: "One-row portfolio strip showing Cat-Eye, Fairy, Doll, and a false-lash product packaging concept",
+        },
+      ],
+    },
+  ],
+    {
+      number: "03",
       title: "Repackaging Crowdfunding",
       period: "2019–2020",
       background: [
@@ -77,7 +108,7 @@ export const sideCases: Record<Locale, ZigzagCase[]> = {
       ],
     },
     {
-      number: "03",
+      number: "04",
       title: "Public Bike App Usability",
       period: "2019–2020",
       background: [
@@ -119,38 +150,6 @@ export const sideCases: Record<Locale, ZigzagCase[]> = {
       ],
     },
 
-    {
-      number: "04",
-      title: "K-lash Canada Market Test",
-      period: "Dec 2026–Present",
-      background: [
-        "While staying in Vancouver, I noticed new shops focused entirely on Korean products opening around me. I felt how visible Korean beauty had become in the North American market.",
-        "I was curious whether that interest extended to Korean lash styles, a category I personally care about. I also saw hands-on marketing as an experience gap in my PM toolkit.",
-        "Before investing in a physical product, I wanted to test whether a K-beauty-inspired lash concept could earn awareness and follow interest in Canada. This is an early market test, not a product launch.",
-      ],
-      action: [
-        "**1. Content plan:** prepared a five-day Instagram plan around eye-focused AI-generated concepts across Cat-Eye, Fairy, and Doll styles. I varied model appearance and eyes-open or eyes-closed views; six feed posts were live at the first review.",
-        "**2. First ad:** tracked the initial two-day campaign while it was still running. At the snapshot, CA$7.12 of the CA$30 budget had been spent, reaching 698 people and generating 759 views and 85 profile visits at CA$0.08 per visit.",
-        "**3. Audience learning:** the snapshot showed 65.2% male reach. I plan to compare a women-focused Canadian audience using the same creative after the current campaign ends, so the next read isolates the audience effect.",
-        "**4. Evaluation workflow:** I am using the account for hands-on marketing practice and to collect signals for a creative evaluation model. Once the SaaS workflow is ready, I plan to use the model to produce and compare multiple creative variants and scale effective patterns.",
-      ],
-      results: [
-        { label: "Ad spend at snapshot", value: "CA$7.12 / CA$30" },
-        { label: "Profile visits", value: "85 · CA$0.08 each" },
-      ],
-      resultsNote: "The campaign was still running when captured. Profile visits and follows are early signals; purchase intent and sales have not been confirmed.",
-      lesson: [
-        "One test cannot prove market demand. I separate awareness, profile visits, follows, and purchase intent rather than treating them as the same signal. The male-heavy delivery also reminded me to test the audience deliberately. The next step is to improve the creative evaluator, then connect it to SaaS-assisted generation when that workflow is ready.",
-      ],
-      media: [
-        {
-          src: "/images/side/klash-market-test-strip.webp",
-          alt: "One-row portfolio strip showing Cat-Eye, Fairy, Doll, and a false-lash product packaging concept",
-          caption: "Three AI-generated style concepts and an exploratory product mockup. No physical lash product has been made or is for sale.",
-        },
-      ],
-    },
-  ],
   ko: [
     {
       number: "01",
@@ -179,6 +178,37 @@ export const sideCases: Record<Locale, ZigzagCase[]> = {
     },
     {
       number: "02",
+      title: "캐나다 K-lash 시장 테스트",
+      period: "2026.12–진행 중",
+      background: [
+        "밴쿠버에 머물며 한국 상품만 취급하는 매장이 새로 생기는 모습을 현장에서 봤습니다. 북미 시장에서 K-뷰티가 생각보다 가까이 있고 존재감도 크다는 점을 체감했습니다.",
+        "개인적으로 관심 있는 속눈썹 분야에서도 한국식 래시 스타일의 수요가 있을지 궁금했습니다. PM으로 제품과 서비스를 기획해왔지만, 마케팅은 더 직접 경험을 쌓고 싶은 영역이었습니다.",
+        "실물 상품을 만들기 전에 한국 뷰티에서 영감을 얻은 래시 콘셉트가 캐나다에서 인지와 팔로우 관심을 얻는지 확인하고자 했습니다. 초기 시장 테스트이며 제품 출시를 의미하지 않습니다.",
+      ],
+      action: [
+        "**1. 콘텐츠 계획:** Cat-Eye, Fairy, Doll 스타일의 눈 중심 AI 이미지를 바탕으로 5일 콘텐츠 계획을 세웠습니다. 모델과 눈 뜬 모습·감은 모습을 바꾸어 시안을 준비했고, 첫 성과 확인 시점에 피드 게시물 6개가 게시되어 있었습니다.",
+        "**2. 첫 광고:** 진행 중인 2일 광고의 중간 스냅샷을 기록했습니다. CA$30 예산 중 CA$7.12를 집행했고, 698명 도달·759회 조회·프로필 방문 85회·방문당 CA$0.08을 확인했습니다.",
+        "**3. 타깃 학습:** 중간 스냅샷에서 남성 도달 비중이 65.2%였습니다. 다음에는 같은 이미지를 유지하고 여성 중심 캐나다 타깃과 비교해 타깃 영향부터 확인하려 합니다.",
+        "**4. 평가 흐름:** 이 계정은 직접 마케팅을 실행하며 크리에이티브 평가 모델을 개선할 신호를 모으는 실험입니다. SaaS 빌딩이 완료되면 이 모델을 활용해 이미지 여러 버전을 만들고 비교하며 효과가 있는 패턴을 확장할 계획입니다.",
+      ],
+      results: [
+        { label: "광고 지출(중간 스냅샷)", value: "CA$7.12 / CA$30" },
+        { label: "프로필 방문", value: "85회 · 방문당 CA$0.08" },
+      ],
+      resultsNote: "캡처 당시 광고는 진행 중이었습니다. 프로필 방문과 팔로우는 초기 관심 신호이며 구매 의향이나 판매가 확인된 것은 아닙니다.",
+      lesson: [
+        "한 번의 광고로 시장 수요를 확정할 수는 없습니다. 인지, 프로필 방문, 팔로우, 구매 의향을 같은 지표로 보지 않고 나누어 보려고 합니다. 남성 도달 비중이 높았던 결과를 바탕으로 다음 테스트에서는 타깃 효과부터 확인할 계획입니다. 이후 크리에이티브 평가 모델을 고도화해 SaaS 기반 이미지 제작·비교 흐름에 연결하고자 합니다.",
+      ],
+      media: [
+        {
+          src: "/images/side/klash-market-test-strip.webp",
+          alt: "Cat-Eye, Fairy, Doll 래시 스타일과 속눈썹 제품 패키지 시안을 한 줄로 보여주는 이미지",
+        },
+      ],
+    },
+  ],
+    {
+      number: "03",
       title: "스타킹 리패키징 펀딩",
       period: "2019–2020",
       background: [
@@ -210,7 +240,7 @@ export const sideCases: Record<Locale, ZigzagCase[]> = {
       ],
     },
     {
-      number: "03",
+      number: "04",
       title: "공공자전거 앱 사용성 개선",
       period: "2019–2020",
       background: [
@@ -252,36 +282,4 @@ export const sideCases: Record<Locale, ZigzagCase[]> = {
       ],
     },
 
-    {
-      number: "04",
-      title: "캐나다 K-lash 시장 테스트",
-      period: "2026.12–진행 중",
-      background: [
-        "밴쿠버에 머물며 한국 상품만 취급하는 매장이 새로 생기는 모습을 현장에서 봤습니다. 북미 시장에서 K-뷰티가 생각보다 가까이 있고 존재감도 크다는 점을 체감했습니다.",
-        "개인적으로 관심 있는 속눈썹 분야에서도 한국식 래시 스타일의 수요가 있을지 궁금했습니다. PM으로 제품과 서비스를 기획해왔지만, 마케팅은 더 직접 경험을 쌓고 싶은 영역이었습니다.",
-        "실물 상품을 만들기 전에 한국 뷰티에서 영감을 얻은 래시 콘셉트가 캐나다에서 인지와 팔로우 관심을 얻는지 확인하고자 했습니다. 초기 시장 테스트이며 제품 출시를 의미하지 않습니다.",
-      ],
-      action: [
-        "**1. 콘텐츠 계획:** Cat-Eye, Fairy, Doll 스타일의 눈 중심 AI 이미지를 바탕으로 5일 콘텐츠 계획을 세웠습니다. 모델과 눈 뜬 모습·감은 모습을 바꾸어 시안을 준비했고, 첫 성과 확인 시점에 피드 게시물 6개가 게시되어 있었습니다.",
-        "**2. 첫 광고:** 진행 중인 2일 광고의 중간 스냅샷을 기록했습니다. CA$30 예산 중 CA$7.12를 집행했고, 698명 도달·759회 조회·프로필 방문 85회·방문당 CA$0.08을 확인했습니다.",
-        "**3. 타깃 학습:** 중간 스냅샷에서 남성 도달 비중이 65.2%였습니다. 다음에는 같은 이미지를 유지하고 여성 중심 캐나다 타깃과 비교해 타깃 영향부터 확인하려 합니다.",
-        "**4. 평가 흐름:** 이 계정은 직접 마케팅을 실행하며 크리에이티브 평가 모델을 개선할 신호를 모으는 실험입니다. SaaS 빌딩이 완료되면 이 모델을 활용해 이미지 여러 버전을 만들고 비교하며 효과가 있는 패턴을 확장할 계획입니다.",
-      ],
-      results: [
-        { label: "광고 지출(중간 스냅샷)", value: "CA$7.12 / CA$30" },
-        { label: "프로필 방문", value: "85회 · 방문당 CA$0.08" },
-      ],
-      resultsNote: "캡처 당시 광고는 진행 중이었습니다. 프로필 방문과 팔로우는 초기 관심 신호이며 구매 의향이나 판매가 확인된 것은 아닙니다.",
-      lesson: [
-        "한 번의 광고로 시장 수요를 확정할 수는 없습니다. 인지, 프로필 방문, 팔로우, 구매 의향을 같은 지표로 보지 않고 나누어 보려고 합니다. 남성 도달 비중이 높았던 결과를 바탕으로 다음 테스트에서는 타깃 효과부터 확인할 계획입니다. 이후 크리에이티브 평가 모델을 고도화해 SaaS 기반 이미지 제작·비교 흐름에 연결하고자 합니다.",
-      ],
-      media: [
-        {
-          src: "/images/side/klash-market-test-strip.webp",
-          alt: "Cat-Eye, Fairy, Doll 래시 스타일과 속눈썹 제품 패키지 시안을 한 줄로 보여주는 이미지",
-          caption: "AI로 만든 스타일 콘셉트 3종과 제품 패키지 시안입니다. 실물 제품은 제작되지 않았고 판매하지 않습니다.",
-        },
-      ],
-    },
-  ],
 };
