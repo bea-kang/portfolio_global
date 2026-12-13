@@ -63,6 +63,7 @@ export const sideCases: Record<Locale, ZigzagCase[]> = {
       lesson: [
         "When capital is short, finding something else the other side values can change the terms. It was small, but I ran every step of getting a product from an idea into a customer's hands.",
       ],
+      mediaSize: "small",
       media: [
         {
           src: "/images/side/stocking-package.jpg",
@@ -164,6 +165,7 @@ export const sideCases: Record<Locale, ZigzagCase[]> = {
       lesson: [
         "자본이 부족해도 상대에게 줄 수 있는 다른 가치를 찾으면 조건을 바꿀 수 있었습니다. 작은 규모였지만, 상품이 기획에서 고객 손에 닿기까지의 전 과정을 직접 겪어봤습니다.",
       ],
+      mediaSize: "small",
       media: [
         {
           src: "/images/side/stocking-package.jpg",

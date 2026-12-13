@@ -297,12 +297,17 @@ export function CaseVideo({ video }: { video: { src: string; caption?: string } 
 export function RefShots({
   shots,
   compact = false,
+  small = false,
 }: {
   shots: { src: string; alt: string; caption?: string }[];
   /** For phone-width UI captures: at full column width their text renders
    * larger than the body copy, so they pair up in a narrower block (one
    * per row on phones, capped near a phone's own width) with tops aligned. */
   compact?: boolean;
+  /** Shots with different proportions: a narrower block where every frame
+   * shares one ratio, so the captions line up. White fill hides the gap
+   * since these images sit on white. */
+  small?: boolean;
 }) {
   return (
     <div className="mx-auto max-w-4xl px-6 py-4">
@@ -310,16 +315,28 @@ export function RefShots({
         className={
           compact
             ? "mx-auto grid max-w-[18rem] items-start gap-4 sm:max-w-xl sm:grid-cols-2 print:grid-cols-1"
-            : shots.length === 1
+            : small
+              ? "mx-auto grid max-w-[20rem] gap-4 sm:max-w-[40rem] sm:grid-cols-2 print:grid-cols-1"
+              : shots.length === 1
               ? "mx-auto max-w-2xl"
               : "grid gap-4 sm:grid-cols-2 print:grid-cols-1"
         }
       >
         {shots.map((shot) => (
           <figure key={shot.src}>
-            <div className="overflow-hidden rounded-xl border border-neutral-200 bg-neutral-50">
+            <div
+              className={
+                small
+                  ? "aspect-[10/9] overflow-hidden rounded-xl border border-neutral-200 bg-white"
+                  : "overflow-hidden rounded-xl border border-neutral-200 bg-neutral-50"
+              }
+            >
               {/* eslint-disable-next-line @next/next/no-img-element -- see Shot above */}
-              <img src={shot.src} alt={shot.alt} className="block h-auto w-full" />
+              <img
+                src={shot.src}
+                alt={shot.alt}
+                className={small ? "block h-full w-full object-contain" : "block h-auto w-full"}
+              />
             </div>
             {shot.caption && (
               <figcaption className="mt-2 text-xs leading-snug text-neutral-400">

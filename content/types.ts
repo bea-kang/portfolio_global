@@ -11,6 +11,8 @@ export type ZigzagCase = {
   resultsAsText?: boolean;
   lesson: string[];
   media: { src: string; alt: string; caption?: string }[];
+  /** "small" shows the shots in a narrower block, all at one height. */
+  mediaSize?: "small";
   /** One demo clip, shown above the background. */
   video?: { src: string; caption?: string };
   /** External coverage / write-ups about the project. */
