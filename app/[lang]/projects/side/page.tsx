@@ -105,7 +105,7 @@ export default async function SidePage({
             </div>
           </div>
 
-          {c.media.length > 0 && <RefShots shots={c.media} />}
+          {c.media.length > 0 && <RefShots shots={c.media} small={c.mediaSize === "small"} />}
 
           {c.links && (
             <RefLinks label={t.referencesLabel} links={c.links} />
