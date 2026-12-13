@@ -21,53 +21,28 @@ export const sideCases: Record<Locale, ZigzagCase[]> = {
   en: [
     {
       number: "01",
-      title: "AI Lash Try-On + K-lash Market Test",
+      title: "B2B2C Live AI for Beauty Salons",
       period: "Oct 2026–Present",
       background: [
-        "While staying in Vancouver, I noticed new shops focused entirely on Korean products and felt the presence of K-beauty in the North American market firsthand. That made me curious about demand for Korean lash styles, a category I personally care about.",
-        "I also saw marketing as an experience gap in my PM toolkit. I wanted to learn by running real tests instead of waiting until a physical product was ready.",
-        "The first question: can a K-beauty-inspired lash concept earn awareness and follow interest in Canada before product development? The images and packaging here are AI-generated concepts; no physical product has been made or is for sale.",
+        "With lash extensions, the same design can turn out very differently from one customer to the next. So customers often drop off right before booking or change the design during the consultation, which adds consultation time and redo costs.",
+        "I built a service that lets customers check a salon's design portfolio live on their own eyes before visiting, and book from there.",
+        "**Hypothesis:** if customers can see each salon's designs live on their own eyes, fewer drop off before booking, and salon owners save on consultation and complaint costs. The feature links from the salon's social bio and is monetized through usage fees such as a monthly subscription.",
       ],
       action: [
         "**1. Initial plan:** wrote up research (Korea, Japan, Taiwan), cost and roadmap, MVP, and marketing plan, and set up an agent that researches similar services so I notice when the direction needs to change.",
         "**2. Live quality check:** before building screens, built three rendering approaches and compared them: parametric rendering, generative compositing, and transferring lash pixels from a reference. Automated a model judge (length, distribution, texture, density, realism) and compared results across AI models.",
         "**3. Prototyping and pricing:** connected Figma Make to keep design in sync with development, and I'm deploying and iterating on it. Before gauging salon owners' demand, I worked out the AI model costs and set the fee at a minimum margin (14-day free trial, then KRW 29,000 a month).",
-        "**4. Canadian demand test:** opened an Instagram account and tested AI-generated close-up concepts across Cat-Eye, Fairy, and Doll styles, with diverse models and open or closed eyes. Six feed posts were live at the first review. The aim was to learn whether people understand and follow a Korean lash concept before investing in a physical product.",
-        "**5. Ad readout:** reviewed the first ad while it was still running and recorded spend, reach, profile visits, and cost per visit. The snapshot showed CA$7.12 spent, 698 reached, 85 profile visits, and CA$0.08 per visit. Men accounted for 65.2% of the audience, prompting a follow-up test with the same creative and a women-focused audience. This was an early funnel signal, not purchase validation.",
-        "**6. Next:** I plan to refine a creative evaluation model using campaign results. Once the SaaS workflow is ready, I plan to use it to produce and compare multiple creative variants and scale the patterns that perform best.",
+        "**4. Build-in-public content:** shared the product build process through short-form content and used audience signals to decide what to explain next.",
       ],
       results: [
-        { label: "MVP", value: "Live-only try-on built" },
-        { label: "First ad snapshot", value: "85 profile visits · CA$0.08 each" },
+        { label: "Status", value: "Live-only MVP built" },
       ],
       resultsAsText: true,
-      resultsNote: "One campaign snapshot taken mid-flight; no physical product or purchase result is being claimed.",
       video: { src: "/videos/lash-demo.mp4" },
       lesson: [
-        "AI let me cover research, code, scoring, and content on my own, but the product was shaped by what I chose to leave out. I cut generative capture for privacy and speed. I am applying the same discipline to marketing: profile visits are early interest signals, not proof of purchase demand. The next step is to improve the creative evaluation model, then use it to generate and compare multiple variants when the SaaS workflow is ready.",
+        "AI let me cover research, code, scoring, and content on my own, but what decided the product was what to leave out. The MVP settled once I cut the generative capture, the part I had worked hardest on, for privacy and speed. Now I keep a weekly decision log, including reversed decisions and why.",
       ],
-      media: [
-        {
-          src: "/images/side/klash-cat-eye.webp",
-          alt: "AI-generated Cat-Eye lash concept, eyes open",
-          caption: "Cat-Eye · AI-generated style concept",
-        },
-        {
-          src: "/images/side/klash-fairy.webp",
-          alt: "AI-generated Fairy lash concept on an East Asian model, eyes open",
-          caption: "Fairy · AI-generated style concept",
-        },
-        {
-          src: "/images/side/klash-doll.webp",
-          alt: "AI-generated Doll lash concept on a Black model, eyes closed",
-          caption: "Doll · AI-generated style concept",
-        },
-        {
-          src: "/images/side/klash-kit-concept.webp",
-          alt: "AI-generated concept mockup of a three-style false-lash kit and packaging",
-          caption: "Exploratory product and packaging concept only · Not manufactured or for sale",
-        },
-      ],
+      media: [],
     },
     {
       number: "02",
@@ -143,57 +118,64 @@ export const sideCases: Record<Locale, ZigzagCase[]> = {
         },
       ],
     },
+
+    {
+      number: "04",
+      title: "K-lash Canada Market Test",
+      period: "Dec 2026–Present",
+      background: [
+        "While staying in Vancouver, I noticed new shops focused entirely on Korean products opening around me. I felt how visible Korean beauty had become in the North American market.",
+        "I was curious whether that interest extended to Korean lash styles, a category I personally care about. I also saw hands-on marketing as an experience gap in my PM toolkit.",
+        "Before investing in a physical product, I wanted to test whether a K-beauty-inspired lash concept could earn awareness and follow interest in Canada. This is an early market test, not a product launch.",
+      ],
+      action: [
+        "**1. Content plan:** prepared a five-day Instagram plan around eye-focused AI-generated concepts across Cat-Eye, Fairy, and Doll styles. I varied model appearance and eyes-open or eyes-closed views; six feed posts were live at the first review.",
+        "**2. First ad:** tracked the initial two-day campaign while it was still running. At the snapshot, CA$7.12 of the CA$30 budget had been spent, reaching 698 people and generating 759 views and 85 profile visits at CA$0.08 per visit.",
+        "**3. Audience learning:** the snapshot showed 65.2% male reach. I plan to compare a women-focused Canadian audience using the same creative after the current campaign ends, so the next read isolates the audience effect.",
+        "**4. Evaluation workflow:** I am using the account for hands-on marketing practice and to collect signals for a creative evaluation model. Once the SaaS workflow is ready, I plan to use the model to produce and compare multiple creative variants and scale effective patterns.",
+      ],
+      results: [
+        { label: "Ad spend at snapshot", value: "CA$7.12 / CA$30" },
+        { label: "Profile visits", value: "85 · CA$0.08 each" },
+      ],
+      resultsNote: "The campaign was still running when captured. Profile visits and follows are early signals; purchase intent and sales have not been confirmed.",
+      lesson: [
+        "One test cannot prove market demand. I separate awareness, profile visits, follows, and purchase intent rather than treating them as the same signal. The male-heavy delivery also reminded me to test the audience deliberately. The next step is to improve the creative evaluator, then connect it to SaaS-assisted generation when that workflow is ready.",
+      ],
+      media: [
+        {
+          src: "/images/side/klash-market-test-strip.webp",
+          alt: "One-row portfolio strip showing Cat-Eye, Fairy, Doll, and a false-lash product packaging concept",
+          caption: "Three AI-generated style concepts and an exploratory product mockup. No physical lash product has been made or is for sale.",
+        },
+      ],
+    },
   ],
   ko: [
     {
       number: "01",
-      title: "AI 속눈썹 체험과 K-lash 시장 테스트",
+      title: "B2B2C 뷰티샵 Live AI",
       period: "2026.10–진행 중",
       background: [
-        "밴쿠버에 머물며 한국 상품만 취급하는 매장이 새로 생기는 모습을 보고, 북미 시장에서 K-뷰티가 생각보다 넓게 자리 잡고 있다는 점을 현장에서 체감했습니다. 개인적으로 관심 있는 속눈썹 분야에서도 한국식 래시 스타일에 대한 수요가 있을지 궁금했습니다.",
-        "PM으로 제품 문제 정의와 서비스 빌딩 경험은 쌓았지만, 마케팅은 직접 실행하며 경험을 더 보완하고 싶은 영역이었습니다. 실물 제품을 먼저 개발하지 않고 계정을 열어 이미지와 광고로 가설을 테스트하기로 했습니다.",
-        "첫 질문은 한국 뷰티에서 영감을 얻은 래시 콘셉트가 캐나다에서 이해와 팔로우 관심을 얻을 수 있는지였습니다. 이미지와 패키지는 생성형 AI로 만든 콘셉트 시안이며, 실물 제품은 제작되지 않았고 판매나 Amazon.ca 출시도 확정되지 않았습니다.",
+        "속눈썹 연장은 고객에 따라 같은 디자인도 시술 결과 차이가 큽니다. 이에 예약 직전 이탈 또는 실제 상담시 디자인이 변경되는 경우가 많고, 상담 시간, 재시술 등 비용이 추가되는 구조입니다.",
+        "방문 전에 샵의 디자인 포트폴리오를 라이브로 확인해보고, 예약할 수 있는 서비스를 빌딩했습니다.",
+        "**가설:** 소비자가 자신의 눈에 샵별 디자인을 라이브로 확인할 수 있는 경우 예약 전 이탈이 줄고, 샵 사장님은 상담·클레임 비용을 절약할 수 있다. 해당 기능을 SNS 바이오에 연동시키고 월 요금 등 사용 요금으로 수익화한다.",
       ],
       action: [
         "**1. 최초 설계:** 리서치(국내·일본·대만), 비용·로드맵, MVP 및 마케팅 계획을 정리하고 에이전트를 생성하여 유사 서비스를 리서치, 방향 수정이 필요한 경우 인지할 수 있도록 설계했습니다.",
         "**2. live 품질 검증:** 화면 개발 전 렌더링 3방식(파라미터 렌더링, 생성형 합성, 레퍼런스 속눈썹 픽셀 이식)을 만들어 비교했습니다. 모델 심사(길이·분포·질감·밀도·실제감)를 자동화하고 AI별 결과값을 비교했습니다.",
         "**3. 프로토타이핑 및 프라이싱 설계:** Figma Make 연동을 통해 개발과 싱크하고 배포, 수정 중입니다. 뷰티샵 운영자의 수요 파악 전, AI 모델 사용 비용을 파악하고 최소 마진을 잡아 사용료를 책정했습니다. (14일 무료, 1개월 2만9천원)",
-        "**4. 캐나다 수요 테스트:** 인스타그램 계정을 열고 Cat-Eye, Fairy, Doll 스타일을 다양한 모델과 눈 뜬 컷·감은 컷으로 제작해 올렸습니다. 첫 성과 확인 시점에 피드 게시물 6개가 게시되어 있었습니다. 실물 제품 개발 전에 한국식 래시 콘셉트의 인지와 팔로우 관심을 살펴보는 것이 목적이었습니다.",
-        "**5. 광고 분석:** 첫 광고가 진행 중일 때 지출, 도달, 프로필 방문, 방문당 비용을 기록했습니다. 중간 스냅샷은 CA$7.12 집행, 도달 698명, 프로필 방문 85회, 방문당 CA$0.08이었습니다. 남성 도달 비중 65.2%를 확인해 같은 이미지를 유지하고 여성 중심 타깃과 비교하는 다음 테스트를 설계했습니다. 광고가 종료되기 전 수치라 구매 수요의 증거로 해석하지 않았습니다.",
-        "**6. 다음 단계:** 광고 성과를 바탕으로 크리에이티브 평가 모델을 고도화하고자 합니다. SaaS 빌딩이 완료되면 이 평가 방식을 이미지 여러 버전을 제작·비교하는 과정에 적용해 효과를 높일 계획입니다.",
+        "**4. 빌드 과정 콘텐츠:** 서비스 제작 과정을 숏폼으로 공유하고, 콘텐츠 반응을 다음 설명 주제에 반영했습니다.",
       ],
       results: [
-        { label: "MVP", value: "라이브 전용 체험 기능 완성" },
-        { label: "첫 광고 스냅샷", value: "프로필 방문 85회 · 방문당 CA$0.08" },
+        { label: "현재", value: "라이브 전용 MVP 완성" },
       ],
       resultsAsText: true,
-      resultsNote: "진행 중인 광고의 중간 수치입니다. 실물 제품이나 구매 결과를 확인한 것은 아닙니다.",
       video: { src: "/videos/lash-demo.mp4" },
       lesson: [
-        "AI로 리서치·개발·채점·콘텐츠를 직접 다룰 수 있었지만, 제품은 무엇을 빼는지 결정하면서 구체화됐습니다. 개인정보와 속도를 고려해 생성형 캡처를 제외했습니다. 마케팅에서도 프로필 방문을 구매 수요로 단정하지 않고, 초기 관심 신호와 실제 구매 의향을 구분하려 합니다. 광고 결과로 크리에이티브 평가 모델을 개선하고, SaaS 완성 후 이미지 여러 버전을 만들고 비교하는 흐름에 적용할 계획입니다.",
+        "AI로 리서치·개발·채점·콘텐츠를 혼자 커버할 수 있었지만, 제품을 결정한 건 무엇을 뺄지였습니다. 가장 공들인 생성형 캡처를 개인정보와 속도 기준으로 빼고 나서 MVP가 정리됐습니다. 지금은 매주 결정 로그를 남기고, 뒤집은 결정도 이유와 함께 기록합니다.",
       ],
-      media: [
-        {
-          src: "/images/side/klash-cat-eye.webp",
-          alt: "눈 뜬 Cat-Eye 속눈썹 스타일 AI 콘셉트",
-          caption: "Cat-Eye · AI 생성 스타일 콘셉트",
-        },
-        {
-          src: "/images/side/klash-fairy.webp",
-          alt: "눈 뜬 동아시아 모델의 Fairy 속눈썹 AI 콘셉트",
-          caption: "Fairy · AI 생성 스타일 콘셉트",
-        },
-        {
-          src: "/images/side/klash-doll.webp",
-          alt: "눈 감은 흑인 모델의 Doll 속눈썹 AI 콘셉트",
-          caption: "Doll · AI 생성 스타일 콘셉트",
-        },
-        {
-          src: "/images/side/klash-kit-concept.webp",
-          alt: "세 가지 속눈썹 스타일을 담은 키트 패키지 AI 시안",
-          caption: "탐색용 제품·패키지 시안 · 미제작, 판매하지 않음",
-        },
-      ],
+      media: [],
     },
     {
       number: "02",
@@ -266,6 +248,38 @@ export const sideCases: Record<Locale, ZigzagCase[]> = {
           src: "/images/side/bike-stations.jpg",
           alt: "대여소 두 곳에 비치한 안내 책자",
           caption: "실제 비치 모습 (종로3가역 2번 출구 뒤, 서울여대 남문 대여소)",
+        },
+      ],
+    },
+
+    {
+      number: "04",
+      title: "캐나다 K-lash 시장 테스트",
+      period: "2026.12–진행 중",
+      background: [
+        "밴쿠버에 머물며 한국 상품만 취급하는 매장이 새로 생기는 모습을 현장에서 봤습니다. 북미 시장에서 K-뷰티가 생각보다 가까이 있고 존재감도 크다는 점을 체감했습니다.",
+        "개인적으로 관심 있는 속눈썹 분야에서도 한국식 래시 스타일의 수요가 있을지 궁금했습니다. PM으로 제품과 서비스를 기획해왔지만, 마케팅은 더 직접 경험을 쌓고 싶은 영역이었습니다.",
+        "실물 상품을 만들기 전에 한국 뷰티에서 영감을 얻은 래시 콘셉트가 캐나다에서 인지와 팔로우 관심을 얻는지 확인하고자 했습니다. 초기 시장 테스트이며 제품 출시를 의미하지 않습니다.",
+      ],
+      action: [
+        "**1. 콘텐츠 계획:** Cat-Eye, Fairy, Doll 스타일의 눈 중심 AI 이미지를 바탕으로 5일 콘텐츠 계획을 세웠습니다. 모델과 눈 뜬 모습·감은 모습을 바꾸어 시안을 준비했고, 첫 성과 확인 시점에 피드 게시물 6개가 게시되어 있었습니다.",
+        "**2. 첫 광고:** 진행 중인 2일 광고의 중간 스냅샷을 기록했습니다. CA$30 예산 중 CA$7.12를 집행했고, 698명 도달·759회 조회·프로필 방문 85회·방문당 CA$0.08을 확인했습니다.",
+        "**3. 타깃 학습:** 중간 스냅샷에서 남성 도달 비중이 65.2%였습니다. 다음에는 같은 이미지를 유지하고 여성 중심 캐나다 타깃과 비교해 타깃 영향부터 확인하려 합니다.",
+        "**4. 평가 흐름:** 이 계정은 직접 마케팅을 실행하며 크리에이티브 평가 모델을 개선할 신호를 모으는 실험입니다. SaaS 빌딩이 완료되면 이 모델을 활용해 이미지 여러 버전을 만들고 비교하며 효과가 있는 패턴을 확장할 계획입니다.",
+      ],
+      results: [
+        { label: "광고 지출(중간 스냅샷)", value: "CA$7.12 / CA$30" },
+        { label: "프로필 방문", value: "85회 · 방문당 CA$0.08" },
+      ],
+      resultsNote: "캡처 당시 광고는 진행 중이었습니다. 프로필 방문과 팔로우는 초기 관심 신호이며 구매 의향이나 판매가 확인된 것은 아닙니다.",
+      lesson: [
+        "한 번의 광고로 시장 수요를 확정할 수는 없습니다. 인지, 프로필 방문, 팔로우, 구매 의향을 같은 지표로 보지 않고 나누어 보려고 합니다. 남성 도달 비중이 높았던 결과를 바탕으로 다음 테스트에서는 타깃 효과부터 확인할 계획입니다. 이후 크리에이티브 평가 모델을 고도화해 SaaS 기반 이미지 제작·비교 흐름에 연결하고자 합니다.",
+      ],
+      media: [
+        {
+          src: "/images/side/klash-market-test-strip.webp",
+          alt: "Cat-Eye, Fairy, Doll 래시 스타일과 속눈썹 제품 패키지 시안을 한 줄로 보여주는 이미지",
+          caption: "AI로 만든 스타일 콘셉트 3종과 제품 패키지 시안입니다. 실물 제품은 제작되지 않았고 판매하지 않습니다.",
         },
       ],
     },
