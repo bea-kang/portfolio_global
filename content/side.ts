@@ -58,17 +58,17 @@ export const sideCases: Record<Locale, ZigzagCase[]> = {
       ],
       action: [
         "**1. Content plan:** prepared a five-day Instagram plan around eye-focused AI-generated concepts across Cat-Eye, Fairy, and Doll styles. I varied model appearance and eyes-open or eyes-closed views; six feed posts were live at the first review.",
-        "**2. First ad:** tracked the initial two-day campaign while it was still running. At the snapshot, CA$7.12 of the CA$30 budget had been spent, reaching 698 people and generating 759 views and 85 profile visits at CA$0.08 per visit.",
-        "**3. Audience learning:** the snapshot showed 65.2% male reach. I plan to compare a women-focused Canadian audience using the same creative after the current campaign ends, so the next read isolates the audience effect.",
-        "**4. Evaluation workflow:** I am using the account for hands-on marketing practice and to collect signals for a creative evaluation model. Once the SaaS workflow is ready, I plan to use the model to produce and compare multiple creative variants and scale effective patterns.",
+        "**2. Initial ad snapshot:** recorded a mid-campaign read from the first two-day ad. At the snapshot, CA$7.12 of the CA$30 budget had been spent, reaching 698 people and generating 759 views and 85 profile visits at CA$0.08 per visit. This is an interim baseline, not a final result.",
+        "**3. Next audience test:** the snapshot showed 65.2% male reach. After this campaign ends, I will run the same creative with a women-focused Canadian audience. Holding the creative constant lets me isolate how the audience changes delivery and profile visits.",
+        "**4. Repeatable ad loop:** I record each ad’s spend, elapsed time, reach, views, profile visits, follows, and audience mix. I compare ads at similar elapsed times, then change one variable at a time so each round informs the next creative and audience choice. The account also gives me hands-on marketing practice and signals for a creative evaluator that can generate and compare variants when the SaaS workflow is ready.",
       ],
       results: [
         { label: "Ad spend at snapshot", value: "CA$7.12 / CA$30" },
         { label: "Profile visits", value: "85 · CA$0.08 each" },
       ],
-      resultsNote: "The campaign was still running when captured. Profile visits and follows are early signals; purchase intent and sales have not been confirmed.",
+      resultsNote: "This first ad was still running at the snapshot. The figures are an interim baseline, not cumulative campaign performance. Profile visits and follows are early signals; purchase intent and sales have not been confirmed. I will compare each follow-up ad separately at a similar elapsed time.",
       lesson: [
-        "One test cannot prove market demand. I separate awareness, profile visits, follows, and purchase intent rather than treating them as the same signal. The male-heavy delivery also reminded me to test the audience deliberately. The next step is to improve the creative evaluator, then connect it to SaaS-assisted generation when that workflow is ready.",
+        "One ad cannot prove market demand. I separate awareness, profile visits, follows, and purchase intent rather than treating them as the same signal. I use the first ad as a baseline, keep the creative constant for the next audience test, then vary one creative element at a time. This gives each round a clear question and helps me build an evidence-based creative evaluator for the SaaS workflow.",
       ],
       media: [
         {
@@ -193,17 +193,17 @@ export const sideCases: Record<Locale, ZigzagCase[]> = {
       ],
       action: [
         "**1. 콘텐츠 계획:** Cat-Eye, Fairy, Doll 스타일의 눈 중심 AI 이미지를 바탕으로 5일 콘텐츠 계획을 세웠습니다. 모델과 눈 뜬 모습·감은 모습을 바꾸어 시안을 준비했고, 첫 성과 확인 시점에 피드 게시물 6개가 게시되어 있었습니다.",
-        "**2. 첫 광고:** 진행 중인 2일 광고의 중간 스냅샷을 기록했습니다. CA$30 예산 중 CA$7.12를 집행했고, 698명 도달·759회 조회·프로필 방문 85회·방문당 CA$0.08을 확인했습니다.",
-        "**3. 타깃 학습:** 중간 스냅샷에서 남성 도달 비중이 65.2%였습니다. 다음에는 같은 이미지를 유지하고 여성 중심 캐나다 타깃과 비교해 타깃 영향부터 확인하려 합니다.",
-        "**4. 평가 흐름:** 이 계정은 직접 마케팅을 실행하며 크리에이티브 평가 모델을 개선할 신호를 모으는 실험입니다. SaaS 빌딩이 완료되면 이 모델을 활용해 이미지 여러 버전을 만들고 비교하며 효과가 있는 패턴을 확장할 계획입니다.",
+        "**2. 첫 광고 중간 스냅샷:** 진행 중인 2일 광고의 중간 수치를 기록했습니다. CA$30 예산 중 CA$7.12를 집행했고, 698명 도달·759회 조회·프로필 방문 85회·방문당 CA$0.08을 확인했습니다. 최종 성과가 아닌 다음 테스트의 기준점입니다.",
+        "**3. 다음 타깃 테스트:** 중간 스냅샷에서 남성 도달 비중이 65.2%였습니다. 현재 광고가 끝나면 같은 이미지를 유지하고 여성 중심 캐나다 타깃으로 테스트해, 소재는 고정한 채 타깃에 따른 도달과 프로필 방문 차이를 확인합니다.",
+        "**4. 반복 광고 루프:** 광고별 지출, 집행 경과 시간, 도달, 조회, 프로필 방문, 팔로우, 타깃 구성을 기록합니다. 비슷한 경과 시점끼리 비교하고, 한 번에 한 변수만 바꾸어 다음 소재와 타깃 선택에 반영합니다. 계정 운영으로 마케팅을 직접 경험하고 크리에이티브 평가 모델에 필요한 신호를 모읍니다. SaaS 흐름이 완성되면 모델로 여러 소재를 만들고 비교해 효과가 확인된 패턴을 확장할 계획입니다.",
       ],
       results: [
         { label: "광고 지출(중간 스냅샷)", value: "CA$7.12 / CA$30" },
         { label: "프로필 방문", value: "85회 · 방문당 CA$0.08" },
       ],
-      resultsNote: "캡처 당시 광고는 진행 중이었습니다. 프로필 방문과 팔로우는 초기 관심 신호이며 구매 의향이나 판매가 확인된 것은 아닙니다.",
+      resultsNote: "첫 광고는 캡처 당시 진행 중이었습니다. 수치는 중간 기준점이며 누적 성과가 아닙니다. 프로필 방문과 팔로우는 초기 관심 신호이고, 구매 의향이나 판매가 확인된 것은 아닙니다. 이후 광고는 비슷한 집행 경과 시점끼리 따로 비교합니다.",
       lesson: [
-        "한 번의 광고로 시장 수요를 확정할 수는 없습니다. 인지, 프로필 방문, 팔로우, 구매 의향을 같은 지표로 보지 않고 나누어 보려고 합니다. 남성 도달 비중이 높았던 결과를 바탕으로 다음 테스트에서는 타깃 효과부터 확인할 계획입니다. 이후 크리에이티브 평가 모델을 고도화해 SaaS 기반 이미지 제작·비교 흐름에 연결하고자 합니다.",
+        "한 번의 광고로 시장 수요를 확정할 수는 없습니다. 인지, 프로필 방문, 팔로우, 구매 의향을 분리해 봅니다. 첫 광고를 기준점으로 삼고 다음 테스트는 소재를 유지한 채 타깃을 바꾸며, 이후에는 한 번에 한 소재 요소만 바꿔 비교합니다. 이렇게 쌓은 결과를 바탕으로 크리에이티브 평가 모델을 고도화하고 SaaS 이미지 제작·비교 흐름에 연결하고자 합니다.",
       ],
       media: [
         {
