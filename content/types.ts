@@ -13,8 +13,8 @@ export type ZigzagCase = {
   media: { src: string; alt: string; caption?: string }[];
   /** One demo clip, shown above the background. */
   video?: { src: string; caption?: string };
-  /** Side-by-side demo links (e.g. A/B landing pages). */
-  demoLinks?: { label: string; href: string }[];
+  /** Side-by-side live demo iframes (e.g. A/B landing pages). */
+  demoFrames?: { label: string; src: string }[];
   /** External coverage / write-ups about the project. */
   links?: { source: string; title: string; href: string }[];
 };

@@ -69,19 +69,22 @@ export default async function SidePage({
           </div>
 
           {c.video && <CaseVideo video={c.video} />}
-          {c.demoLinks && (
-            <div className="mx-auto flex max-w-3xl gap-3 px-6 pt-4">
-              {c.demoLinks.map((link) => (
-                <a
-                  key={link.href}
-                  href={link.href}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="inline-flex h-10 items-center rounded-lg border border-neutral-200 bg-neutral-50 px-4 text-sm font-medium text-neutral-700 transition-colors hover:border-neutral-400 hover:bg-white hover:text-neutral-900"
-                >
-                  {link.label}
-                  <span className="ml-1.5 text-neutral-400">↗</span>
-                </a>
+          {c.demoFrames && (
+            <div className="mx-auto grid max-w-3xl grid-cols-2 gap-4 px-6 pt-6">
+              {c.demoFrames.map((frame) => (
+                <div key={frame.src} className="flex flex-col gap-1.5">
+                  <p className="text-xs font-medium text-neutral-400">
+                    {frame.label}
+                  </p>
+                  <div className="relative aspect-[9/16] w-full overflow-hidden rounded-lg border border-neutral-200 bg-white">
+                    <iframe
+                      src={frame.src}
+                      className="absolute inset-0 h-[300%] w-[300%] origin-top-left scale-[0.3333] border-0"
+                      loading="lazy"
+                      sandbox="allow-scripts allow-same-origin"
+                    />
+                  </div>
+                </div>
               ))}
             </div>
           )}
