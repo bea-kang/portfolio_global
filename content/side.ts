@@ -74,7 +74,6 @@ export const sideCases: Record<Locale, ZigzagCase[]> = {
         },
       ],
     },
-  ],
     {
       number: "03",
       title: "Repackaging Crowdfunding",
@@ -150,6 +149,7 @@ export const sideCases: Record<Locale, ZigzagCase[]> = {
       ],
     },
 
+  ],
   ko: [
     {
       number: "01",
@@ -206,7 +206,6 @@ export const sideCases: Record<Locale, ZigzagCase[]> = {
         },
       ],
     },
-  ],
     {
       number: "03",
       title: "스타킹 리패키징 펀딩",
@@ -282,4 +281,5 @@ export const sideCases: Record<Locale, ZigzagCase[]> = {
       ],
     },
 
+  ],
 };
