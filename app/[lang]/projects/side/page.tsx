@@ -69,6 +69,22 @@ export default async function SidePage({
           </div>
 
           {c.video && <CaseVideo video={c.video} />}
+          {c.demoLinks && (
+            <div className="mx-auto flex max-w-3xl gap-3 px-6 pt-4">
+              {c.demoLinks.map((link) => (
+                <a
+                  key={link.href}
+                  href={link.href}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="inline-flex h-10 items-center rounded-lg border border-neutral-200 bg-neutral-50 px-4 text-sm font-medium text-neutral-700 transition-colors hover:border-neutral-400 hover:bg-white hover:text-neutral-900"
+                >
+                  {link.label}
+                  <span className="ml-1.5 text-neutral-400">↗</span>
+                </a>
+              ))}
+            </div>
+          )}
           <Section title={t.backgroundLabel} paragraphs={c.background} />
           <Section title={t.actionLabel} paragraphs={c.action} />
 
