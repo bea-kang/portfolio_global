@@ -54,7 +54,7 @@ export const sideCases: Record<Locale, ZigzagCase[]> = {
       background: [
         "While staying in Vancouver, I noticed new shops focused entirely on Korean products opening around me. I felt how visible Korean beauty had become in the North American market.",
         "I was curious whether that interest extended to Korean lash styles, a category I personally care about. I also saw hands-on marketing as an experience gap in my PM toolkit.",
-        "Before investing in a physical product, I wanted to test whether a K-beauty-inspired lash concept could earn awareness and follow interest in Canada. This is an early market test, not a product launch.",
+        "I started by testing AI-generated content to gauge market response. Based on those signals, I planned to automate model and photo generation and apply the workflow to marketing the app and service.",
       ],
       action: [
         "**1. Content plan:** prepared a five-day Instagram plan around eye-focused AI-generated concepts across Cat-Eye, Fairy, and Doll styles. I varied model appearance and eyes-open or eyes-closed views; six feed posts were live at the first review.",
@@ -189,7 +189,7 @@ export const sideCases: Record<Locale, ZigzagCase[]> = {
       background: [
         "밴쿠버에 머물며 한국 상품만 취급하는 매장이 새로 생기는 모습을 현장에서 봤습니다. 북미 시장에서 K-뷰티가 생각보다 가까이 있고 존재감도 크다는 점을 체감했습니다.",
         "개인적으로 관심 있는 속눈썹 분야에서도 한국식 래시 스타일의 수요가 있을지 궁금했습니다. PM으로 제품과 서비스를 기획해왔지만, 마케팅은 더 직접 경험을 쌓고 싶은 영역이었습니다.",
-        "실물 상품을 만들기 전에 한국 뷰티에서 영감을 얻은 래시 콘셉트가 캐나다에서 인지와 팔로우 관심을 얻는지 확인하고자 했습니다. 초기 시장 테스트이며 제품 출시를 의미하지 않습니다.",
+        "AI 콘텐츠 테스트를 먼저 진행해 시장 반응을 확인하고, 그 결과를 바탕으로 모델·사진 생성 과정을 자동화해 앱·서비스 마케팅 전략에 적용하고자 시작했습니다.",
       ],
       action: [
         "**1. 콘텐츠 계획:** Cat-Eye, Fairy, Doll 스타일의 눈 중심 AI 이미지를 바탕으로 5일 콘텐츠 계획을 세웠습니다. 모델과 눈 뜬 모습·감은 모습을 바꾸어 시안을 준비했고, 첫 성과 확인 시점에 피드 게시물 6개가 게시되어 있었습니다.",
