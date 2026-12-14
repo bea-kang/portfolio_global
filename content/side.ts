@@ -58,9 +58,7 @@ export const sideCases: Record<Locale, ZigzagCase[]> = {
       ],
       action: [
         "**1. Content plan:** prepared a five-day Instagram plan around eye-focused AI-generated concepts across Cat-Eye, Fairy, and Doll styles. I varied model appearance and eyes-open or eyes-closed views; six feed posts were live at the first review.",
-        "**2. Initial ad snapshot:** recorded a mid-campaign read from the first two-day ad. At the snapshot, CA$7.12 of the CA$30 budget had been spent, reaching 698 people and generating 759 views and 85 profile visits at CA$0.08 per visit. This is an interim baseline, not a final result.",
-        "**3. Next audience test:** the snapshot showed 65.2% male reach. After this campaign ends, I will run the same creative with a women-focused Canadian audience. Holding the creative constant lets me isolate how the audience changes delivery and profile visits.",
-        "**4. Repeatable ad loop:** I record each ad’s spend, elapsed time, reach, views, profile visits, follows, and audience mix. I compare ads at similar elapsed times, then change one variable at a time so each round informs the next creative and audience choice. The account also gives me hands-on marketing practice and signals for a creative evaluator that can generate and compare variants when the SaaS workflow is ready.",
+        "**2. Repeatable ad loop:** I record each ad’s spend, elapsed time, reach, views, profile visits, follows, and audience mix. I compare ads at similar elapsed times, then change one variable at a time so each round informs the next creative and audience choice. The account also gives me hands-on marketing practice and signals for a creative evaluator that can generate and compare variants when the SaaS workflow is ready.",
       ],
       results: [
         { label: "Ad spend at snapshot", value: "CA$7.12 / CA$30" },
@@ -193,9 +191,7 @@ export const sideCases: Record<Locale, ZigzagCase[]> = {
       ],
       action: [
         "**1. 콘텐츠 계획:** Cat-Eye, Fairy, Doll 스타일의 눈 중심 AI 이미지를 바탕으로 5일 콘텐츠 계획을 세웠습니다. 모델과 눈 뜬 모습·감은 모습을 바꾸어 시안을 준비했고, 첫 성과 확인 시점에 피드 게시물 6개가 게시되어 있었습니다.",
-        "**2. 첫 광고 중간 스냅샷:** 진행 중인 2일 광고의 중간 수치를 기록했습니다. CA$30 예산 중 CA$7.12를 집행했고, 698명 도달·759회 조회·프로필 방문 85회·방문당 CA$0.08을 확인했습니다. 최종 성과가 아닌 다음 테스트의 기준점입니다.",
-        "**3. 다음 타깃 테스트:** 중간 스냅샷에서 남성 도달 비중이 65.2%였습니다. 현재 광고가 끝나면 같은 이미지를 유지하고 여성 중심 캐나다 타깃으로 테스트해, 소재는 고정한 채 타깃에 따른 도달과 프로필 방문 차이를 확인합니다.",
-        "**4. 반복 광고 루프:** 광고별 지출, 집행 경과 시간, 도달, 조회, 프로필 방문, 팔로우, 타깃 구성을 기록합니다. 비슷한 경과 시점끼리 비교하고, 한 번에 한 변수만 바꾸어 다음 소재와 타깃 선택에 반영합니다. 계정 운영으로 마케팅을 직접 경험하고 크리에이티브 평가 모델에 필요한 신호를 모읍니다. SaaS 흐름이 완성되면 모델로 여러 소재를 만들고 비교해 효과가 확인된 패턴을 확장할 계획입니다.",
+        "**2. 반복 광고 루프:** 광고별 지출, 집행 경과 시간, 도달, 조회, 프로필 방문, 팔로우, 타깃 구성을 기록합니다. 비슷한 경과 시점끼리 비교하고, 한 번에 한 변수만 바꾸어 다음 소재와 타깃 선택에 반영합니다. 계정 운영으로 마케팅을 직접 경험하고 크리에이티브 평가 모델에 필요한 신호를 모읍니다. SaaS 흐름이 완성되면 모델로 여러 소재를 만들고 비교해 효과가 확인된 패턴을 확장할 계획입니다.",
       ],
       results: [
         { label: "광고 지출(중간 스냅샷)", value: "CA$7.12 / CA$30" },
