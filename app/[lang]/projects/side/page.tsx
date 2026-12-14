@@ -76,10 +76,10 @@ export default async function SidePage({
                   <p className="text-xs font-medium text-neutral-400">
                     {frame.label}
                   </p>
-                  <div className="relative aspect-[9/16] w-full overflow-hidden rounded-lg border border-neutral-200 bg-white">
+                  <div className="relative h-[280px] w-full overflow-hidden rounded-lg border border-neutral-200 bg-white">
                     <iframe
                       src={frame.src}
-                      className="absolute inset-0 h-[300%] w-[300%] origin-top-left scale-[0.3333] border-0"
+                      className="absolute inset-0 h-[200%] w-[200%] origin-top-left scale-50 border-0"
                       loading="lazy"
                       sandbox="allow-scripts allow-same-origin"
                     />
