@@ -61,10 +61,11 @@ export const sideCases: Record<Locale, ZigzagCase[]> = {
         "**2. Repeatable ad loop:** I record each ad’s spend, elapsed time, reach, views, profile visits, follows, and audience mix. I compare ads at similar elapsed times, then change one variable at a time so each round informs the next creative and audience choice. The account also gives me hands-on marketing practice and signals for a creative evaluator that can generate and compare variants when the SaaS workflow is ready.",
       ],
       results: [
-        { label: "Ad spend at snapshot", value: "CA$7.12 / CA$30" },
-        { label: "Profile visits", value: "85 · CA$0.08 each" },
+        { label: "30-day account views", value: "743 · 343 viewers" },
+        { label: "Non-follower views", value: "734 / 743 · 98.8%" },
+        { label: "Profile activity", value: "184 visits · 9 follows" },
       ],
-      resultsNote: "This first ad was still running at the snapshot. The figures are an interim baseline, not cumulative campaign performance. Profile visits and follows are early signals; purchase intent and sales have not been confirmed. I will compare each follow-up ad separately at a similar elapsed time.",
+      resultsNote: "This is an all-content account snapshot, not an ad-specific result. The first paid-ad snapshot was separate: CA$7.12 of CA$30 spent and 85 profile visits at CA$0.08 each. The 30-day profile visits and follows are period totals, not ad-attributed conversions. Purchase intent and sales have not been confirmed.",
       lesson: [
         "One ad cannot prove market demand. I separate awareness, profile visits, follows, and purchase intent rather than treating them as the same signal. I use the first ad as a baseline, keep the creative constant for the next audience test, then vary one creative element at a time. This gives each round a clear question and helps me build an evidence-based creative evaluator for the SaaS workflow.",
       ],
@@ -194,10 +195,11 @@ export const sideCases: Record<Locale, ZigzagCase[]> = {
         "**2. 반복 광고 루프:** 광고별 지출, 집행 경과 시간, 도달, 조회, 프로필 방문, 팔로우, 타깃 구성을 기록합니다. 비슷한 경과 시점끼리 비교하고, 한 번에 한 변수만 바꾸어 다음 소재와 타깃 선택에 반영합니다. 계정 운영으로 마케팅을 직접 경험하고 크리에이티브 평가 모델에 필요한 신호를 모읍니다. SaaS 흐름이 완성되면 모델로 여러 소재를 만들고 비교해 효과가 확인된 패턴을 확장할 계획입니다.",
       ],
       results: [
-        { label: "광고 지출(중간 스냅샷)", value: "CA$7.12 / CA$30" },
-        { label: "프로필 방문", value: "85회 · 방문당 CA$0.08" },
+        { label: "30일 계정 조회", value: "743회 · 시청자 343명" },
+        { label: "비팔로워 조회", value: "734 / 743 · 98.8%" },
+        { label: "프로필 활동", value: "방문 184회 · 팔로우 9회" },
       ],
-      resultsNote: "첫 광고는 캡처 당시 진행 중이었습니다. 수치는 중간 기준점이며 누적 성과가 아닙니다. 프로필 방문과 팔로우는 초기 관심 신호이고, 구매 의향이나 판매가 확인된 것은 아닙니다. 이후 광고는 비슷한 집행 경과 시점끼리 따로 비교합니다.",
+      resultsNote: "전체 콘텐츠의 30일 계정 스냅샷이며 개별 광고 성과가 아닙니다. 첫 유료 광고는 별도 중간 기록으로, CA$30 중 CA$7.12 집행과 프로필 방문 85회(회당 CA$0.08)를 확인했습니다. 30일 프로필 방문과 팔로우는 기간 합계이지 광고 귀속 전환이 아닙니다. 구매 의향이나 판매는 아직 확인되지 않았습니다.",
       lesson: [
         "한 번의 광고로 시장 수요를 확정할 수는 없습니다. 인지, 프로필 방문, 팔로우, 구매 의향을 분리해 봅니다. 첫 광고를 기준점으로 삼고 다음 테스트는 소재를 유지한 채 타깃을 바꾸며, 이후에는 한 번에 한 소재 요소만 바꿔 비교합니다. 이렇게 쌓은 결과를 바탕으로 크리에이티브 평가 모델을 고도화하고 SaaS 이미지 제작·비교 흐름에 연결하고자 합니다.",
       ],
