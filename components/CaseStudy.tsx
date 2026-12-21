@@ -40,7 +40,8 @@ export function CaseStudyHeader({
 /** A bullet is either a plain line, or a line with its own nested points. */
 export type BulletItem = string | { text: string; sub: string[] };
 
-export type SectionBlock = { p: string } | { ul: BulletItem[] };
+export type DecisionFlow = { summary: string; steps: { label: string; text: string }[] };
+export type SectionBlock = DecisionFlow | { p: string } | { ul: BulletItem[] };
 
 /** A section is a heading plus an ordered mix of paragraphs and bullet
  * lists. Passing `paragraphs`/`bullets` is shorthand for the common
@@ -53,14 +54,14 @@ export function Section({
   blocks,
 }: {
   title: string;
-  paragraphs?: string[];
+  paragraphs?: (string | DecisionFlow)[];
   bullets?: BulletItem[];
   blocks?: SectionBlock[];
 }) {
   const resolved: SectionBlock[] =
     blocks ??
     [
-      ...(paragraphs?.map((p) => ({ p })) ?? []),
+      ...(paragraphs?.map((p) => typeof p === "string" ? { p } : p) ?? []),
       ...(bullets ? [{ ul: bullets }] : []),
     ];
 
@@ -73,7 +74,22 @@ export function Section({
       )}
       <div className="mt-4 space-y-4 text-[17px] leading-relaxed text-neutral-800">
         {resolved.map((block, i) =>
-          "ul" in block ? (
+          "steps" in block ? (
+            <ol key={i} className="grid gap-8 sm:grid-cols-3">
+              {block.steps.map(({ label, text }, index) => (
+                <li key={label} className="relative border-t border-neutral-200 pt-3">
+                  {index > 0 && (
+                    <span aria-hidden="true" className="absolute -top-8 left-0 text-neutral-400 sm:top-2 sm:-left-6">
+                      <span className="sm:hidden">↓</span>
+                      <span className="hidden sm:inline">→</span>
+                    </span>
+                  )}
+                  <h3 className="mb-1 font-semibold">{label}</h3>
+                  <RichText text={text} />
+                </li>
+              ))}
+            </ol>
+          ) : "ul" in block ? (
             <Bullets key={i} items={block.ul} />
           ) : (
             <p key={i}>

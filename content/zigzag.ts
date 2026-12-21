@@ -33,7 +33,23 @@ export const zigzagCases: Record<Locale, ZigzagCase[]> = {
       ],
       action: [
         "Defined and led the full seeding product cycle end to end (seller application → selection → product exposure → user application → winner selection → purchase → review) and iterated on it using metrics and seller interviews:",
-        "**Order-success rate fell from 95% to 75%:** users dropped out between selection and ordering: seller stock ran out first, and each user had to order manually. A three-day application window and automatic ordering on selection recovered the rate to 99%.",
+        {
+          summary: "Order success fell from 95% to 75% as stock ran out before checkout. A three-day application window and automatic ordering at selection brought it to 99%.",
+          steps: [
+            {
+              label: "Order success fell",
+              text: "The order success rate fell from **95% to 75%**. We traced the drop to the gap between selection and checkout.",
+            },
+            {
+              label: "Stock ran out",
+              text: "Selected reviewers had to order manually. By the time they checked out, sellers could be out of stock.",
+            },
+            {
+              label: "99% order success",
+              text: "We limited applications to three days and placed orders automatically as soon as we selected reviewers.",
+            },
+          ],
+        },
         "**Seller abuse:** sellers applied in bulk for the exposure and never shipped, pushing CS claims as high as 50 a day. Non-shipment penalty points, blocked listings for sold-out products, and a seller-participation admin returned it to normal.",
         "**Reviews were slow to arrive:** writing a review took 10+ days on average; a revised winner-selection logic and a daily reminder process cut it to under 5 days.",
         "Also owned policy: winner criteria, per-cycle scheduling, listed-product conditions (quantity, shipping, attributes), order/settlement policy, and seller/customer penalties, coordinated with legal and CS.",

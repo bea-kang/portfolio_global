@@ -1,9 +1,11 @@
+import type { DecisionFlow } from "@/components/CaseStudy";
+
 export type ZigzagCase = {
   number: string;
   title: string;
   period: string;
   background: string[];
-  action: string[];
+  action: (string | DecisionFlow)[];
   results: { label: string; value: string }[];
   resultsNote?: string;
   /** Results are a sentence on where the project stands, not numbers,

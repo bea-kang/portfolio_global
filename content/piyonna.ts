@@ -1,13 +1,12 @@
 import type { Locale } from "@/lib/i18n";
-import type { BulletItem } from "@/components/CaseStudy";
+import type { SectionBlock } from "@/components/CaseStudy";
 
 export type PiyonnaShot = { src: string; alt: string; caption?: string };
 
 /** `gallery` puts the live-storefront images above that section; `shots`
  * puts design screenshots below it. */
 export type PiyonnaBlock =
-  | { p: string }
-  | { ul: BulletItem[] }
+  | SectionBlock
   | { gallery: true }
   | { shots: PiyonnaShot[] };
 
@@ -42,18 +41,27 @@ export const piyonna: Record<Locale, PiyonnaContent> = {
         ],
       },
       {
-        title: "Action 1: scope the MVP to how local shoppers arrive",
+        title: "Action 1: Why we started with the product page",
         blocks: [
           {
-            ul: [
+            summary: "Influencer links led French shoppers straight to product pages, so we prioritized reviews from Korean buyers and competitive pricing.",
+            steps: [
               {
-                text: "Interviewed five French shoppers, pulled out the must-haves, and built to those.",
-                sub: [
-                  "How K-beauty and overseas products are perceived locally, and the purchase journey → hooks on the product detail page",
-                  "What drives purchase decisions locally → inventory buying and price optimization",
-                ],
+                label: "How shoppers arrived",
+                text: "French shoppers told me they followed influencer links straight to product pages.",
+              },
+              {
+                label: "What mattered",
+                text: "Did people in Korea actually use the product? Could shoppers get it for less elsewhere?",
+              },
+              {
+                label: "What we prioritized",
+                text: "I put Korean buyer reviews up front and gave our buying team competitor prices to guide pricing.",
               },
             ],
+          },
+          {
+            p: "When stakeholders asked for more features, I used the interviews to explain what shoppers needed first and proposed a phased rollout for the rest.",
           },
         ],
       },

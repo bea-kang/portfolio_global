@@ -64,6 +64,8 @@ function Blocks({ blocks }: { blocks: readonly unknown[] }) {
       {(blocks as SectionBlock[]).map((block, i) =>
         "ul" in block ? (
           <DeckBullets key={i} items={block.ul} />
+        ) : "steps" in block ? (
+          <Para key={i} text={block.summary} />
         ) : "p" in block ? (
           <Para key={i} text={block.p} />
         ) : null,
@@ -336,10 +338,10 @@ export default async function DeckPage({ params }: PageProps<"/[lang]/deck">) {
         ))}
       </Block>
     );
-    const actionBlock = (paras: readonly string[]) => (
+    const actionBlock = (paras: typeof c.action) => (
       <Block label={t.actionLabel}>
         {paras.map((p, i) => (
-          <Para key={i} text={p} />
+          <Para key={i} text={typeof p === "string" ? p : p.summary} />
         ))}
       </Block>
     );
