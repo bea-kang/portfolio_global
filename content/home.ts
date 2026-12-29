@@ -38,13 +38,13 @@ export const home: Record<Locale, HomeContent> = {
     name: "Yebeen (Bea) Kang",
     intro:
       [
-        "Five years as a PM across a 7M MAU commerce platform and a B2B2C research platform. I use AI to actively push out the boundaries of the PM role, and next I want to widen the problems I can solve beyond the product, into monetization and marketing.",
+        "Five years as a PM across a 7M MAU commerce platform and a B2B2C research platform. I use AI to take on more of the work around the PM role. Next, I want to solve problems beyond the product, in monetization and marketing.",
       ],
     availability: "Based in Vancouver, Canada · Open to relocation",
     competencies: [
       {
         title: "I understand the product, the user, and the business",
-        body: "With a clear understanding of users, I set the product's direction fast.",
+        body: "I look at user interviews and business metrics together to set the product direction quickly.",
       },
       {
         title: "I look for my own lessons learned",
@@ -178,18 +178,18 @@ export const home: Record<Locale, HomeContent> = {
     name: "강예빈 (Bea Kang)",
     intro:
       [
-        "5년차 PM으로, 700만 MAU 커머스 및 B2B2C 리서치 플랫폼 업무 경험이 있습니다.",
-        "AI를 통해 PM의 업무 경계를 적극적으로 확장하며 일하고 있습니다. 앞으로는 제품을 넘어 수익화·마케팅까지 해결할 수 있는 문제의 범위를 넓히고 싶습니다.",
+        "5년 차 PM으로, MAU 700만 커머스 플랫폼과 B2B2C 리서치 플랫폼에서 일했습니다.",
+        "AI로 PM의 업무 범위를 넓히며 일하고 있습니다. 앞으로는 제품을 넘어 수익화와 마케팅 문제까지 직접 해결하고 싶습니다.",
       ],
     availability: "캐나다(밴쿠버) 거주 · 해외 이주 가능",
     competencies: [
       {
         title: "제품과 사용자, 비즈니스를 이해합니다",
-        body: "높은 이해를 기반으로 빠르게 제품 방향을 정합니다.",
+        body: "사용자 인터뷰와 비즈니스 지표를 함께 보고 제품 방향을 빠르게 정합니다.",
       },
       {
         title: "스스로 레슨런을 찾습니다",
-        body: "프로젝트마다 배운점, 아쉬운 점을 스스로 정리했고, 팀원과 회고하는 업무 문화를 만들었습니다.",
+        body: "프로젝트마다 배운 점, 아쉬운 점을 스스로 정리했고, 팀원과 회고하는 업무 문화를 만들었습니다.",
       },
     ],
     experienceLabel: "경력",
@@ -234,7 +234,7 @@ export const home: Record<Locale, HomeContent> = {
         org: "필리핀, 캐나다",
         role: "어학 및 현지 근무",
         period: "2026.03–현재",
-        note: "퇴사 후 필리핀 및 캐나다에서 4개월간 어학연수 후 캐나다 내 체류하며 리테일(COS)에서 근무하고 있습니다. 현지 PM 네트워킹 및 사이드 프로젝트, 튜터 활동을 병행하고 있습니다.",
+        note: "퇴사 후 필리핀과 캐나다에서 4개월간 어학연수를 했고, 지금은 캐나다에 머물며 리테일 매장(COS)에서 일하고 있습니다. 현지 PM 네트워킹, 사이드 프로젝트, 튜터 활동도 함께 하고 있습니다.",
       },
     ],
     projectsLabel: "프로젝트",
@@ -247,7 +247,7 @@ export const home: Record<Locale, HomeContent> = {
         title: "뷰티샵 전용 Live AI 서비스",
         period: "2026.10–진행 중",
         blurb:
-          "뷰티샵의 속눈썹 디자인을 예약 전 실시간으로 체험해보는 서비스로, 기획, 개발, 사용자 검증 및 콘텐츠 생성까지 전 과정 빌딩을 담당하고 있습니다.",
+          "뷰티샵의 속눈썹 디자인을 예약 전에 실시간으로 체험해보는 서비스입니다. 기획, 개발, 사용자 검증, 콘텐츠 제작까지 직접 빌딩하고 있습니다.",
         cta: "자세히 보기",
       },
       {
@@ -257,7 +257,7 @@ export const home: Record<Locale, HomeContent> = {
         title: "스타킹 리패키징 펀딩",
         period: "2019–2020",
         blurb:
-          "자본금이 부족한 상황에서 생산 업체와 협상해 발주량을 절반으로 줄이고, 소싱부터 판매·발송·CS까지 직접 운영했습니다.",
+          "자본금이 부족한 상황에서 생산 업체와 협상해 발주량을 절반으로 줄이고, 소싱부터 판매, 발송, CS까지 직접 운영했습니다.",
         cta: "자세히 보기",
       },
       {
@@ -279,7 +279,7 @@ export const home: Record<Locale, HomeContent> = {
         title: "Piyonna (피어나)",
         period: "Product Owner",
         blurb:
-          "프랑스 K뷰티 플랫폼 런칭을 담당하며, AI를 적극 적용하여 현지 리서치, 경쟁사 데이터 스크래핑, 운영 사이트 구축, 정책 설계를 담당했습니다.",
+          "프랑스 K뷰티 플랫폼 런칭을 맡아 현지 리서치, 경쟁사 데이터 스크래핑, 운영 사이트 구축, 정책 설계를 진행했습니다. 이 과정에서 AI를 적극적으로 활용했습니다.",
         cta: "케이스 스터디 보기",
       },
       {
@@ -299,7 +299,7 @@ export const home: Record<Locale, HomeContent> = {
         title: "B2B2C 리서치 플랫폼",
         period: "Associate PM · PM",
         blurb:
-          "리서치 SaaS 웹·앱 플랫폼의 기능 설계와 비즈니스 클라이언트 커뮤니케이션을 담당했습니다.",
+          "리서치 SaaS 웹, 앱 플랫폼의 기능 설계와 비즈니스 클라이언트 커뮤니케이션을 담당했습니다.",
         cta: "케이스 스터디 보기",
       },
       {

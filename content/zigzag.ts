@@ -17,7 +17,7 @@ export const zigzagHeader: Record<
     title: "Zigzag (지그재그): 커머스플랫폼",
     meta: "커머스플랫폼기획 / Product Owner · 2022.07–2025.11",
     intro:
-      "지그재그는 카카오스타일의 패션 커머스 플랫폼으로, 한국에서 700만 MAU에 서비스했습니다. 사용자 리서치를 상시 진행하고 제품·KPI 로드맵을 정의하며, 이터레이션을 담당하며 백로그, 프로젝트를 관리했습니다.",
+      "지그재그는 카카오스타일의 패션 커머스 플랫폼으로, 한국에서 MAU 700만 규모로 운영되는 서비스입니다. 사용자 리서치를 상시 진행하며 제품과 KPI 로드맵을 정의했고, 이터레이션과 백로그, 프로젝트 관리를 담당했습니다.",
   },
 };
 
@@ -29,7 +29,7 @@ export const zigzagCases: Record<Locale, ZigzagCase[]> = {
       period: "2024.03–05 / 09–10, 2025.02–04",
       background: [
         "Halving review credits to cut platform cost dropped review-submission rates by 40% over three months. Reviews drive both purchase intent and seller sales, so we needed another way to generate them. Interviews with the business org found 12 MDs running seeding by hand every week, spreadsheet by spreadsheet (selecting products, recruiting users, booking placements, issuing coupons), which capped how far it could scale.",
-        "**Hypothesis:** turning seeding into a real product, productizing the operating cost sellers were already paying for informally, would recover review volume by leveraging what sellers wanted anyway.",
+        "**Hypothesis:** productizing the seeding program would cut operating costs and recover review volume by building on what sellers already wanted.",
       ],
       action: [
         "Defined and led the full seeding product cycle end to end (seller application → selection → product exposure → user application → winner selection → purchase → review) and iterated on it using metrics and seller interviews:",
@@ -64,7 +64,7 @@ export const zigzagCases: Record<Locale, ZigzagCase[]> = {
         { label: "Operating headcount", value: "5+ / team → 0" },
       ],
       lesson: [
-        "Product quality comes from iterating against users and metrics, not from a single launch. Shipping fast and fixing repeatedly, rather than shipping perfect, is what let the program expand into influencer seeding and an internal-employee segment.",
+        "After launch, I kept improving the program based on user feedback and metrics. I chose to ship fast and fix things as we went, and that let the program expand to influencer seeding and an internal-employee segment.",
       ],
       media: [
         {
@@ -112,7 +112,7 @@ export const zigzagCases: Record<Locale, ZigzagCase[]> = {
       resultsNote:
         "CTR came in low, read as weak initial framing and incentive, but the lift in payment per order (about ₩2,000) outweighed the rise in coupon cost per order (about ₩1,000) in the test group.",
       lesson: [
-        "Maker buy-in decides how fast and how far an experiment goes. Winning over an owner worried about checkout usability took time, so the final UX shipped more conservative than intended, and coupon budget, a variable outside the product's control, kept it from scaling as an always-on surface. Now I settle the guardrails on what I cannot control and win the room before build starts.",
+        "It took time to convince a maker who was worried about checkout usability, so the final UX shipped more conservative than planned. Coupon cost, which the product could not control, also kept it from becoming always-on. Now I list what I cannot control as guardrails and agree on direction with makers before the build starts.",
       ],
       media: [
         {
@@ -135,7 +135,7 @@ export const zigzagCases: Record<Locale, ZigzagCase[]> = {
       resultsNote:
         "Freed up MD, finance, and product time previously spent on compensation and cleanup.",
       lesson: [
-        "Knowing the seller and AMD workflow before, during, and after coupon creation is what let the process come together quickly. An admin built from watching the actual work, not from assumptions, is what saves users time. I still go find the user myself.",
+        "I knew the seller and AMD workflow before, during, and after coupon creation, so I could set up the new process quickly. Designing the admin around the actual work helped users save time, and I still go and meet users myself.",
       ],
       media: [
         {
@@ -171,7 +171,7 @@ export const zigzagCases: Record<Locale, ZigzagCase[]> = {
         },
       ],
       lesson: [
-        "Making an existing feature work is a different job from building a new one. I narrowed to the 15% of users who could actually respond, built the hypothesis on that segment, and confirmed it in the results.",
+        "When improving a feature that already existed, I first had to decide whose behavior could change. I focused on the top 15% of users, built the hypothesis around that segment, and checked it against participation and retention.",
       ],
       media: [],
     },
@@ -191,7 +191,7 @@ export const zigzagCases: Record<Locale, ZigzagCase[]> = {
         { label: "Items per order", value: "2.3 → 3.2" },
       ],
       lesson: [
-        "The follow-up usability work never shipped: the A/B test showed it cost more than it returned. The structural fix landed but its reach stayed capped, because company-wide cost targets and the product's own usage target pointed in opposite directions. Now I check that alignment with the team and leadership throughout a project, not once at kickoff.",
+        "The follow-up usability work did not ship because the A/B test showed it cost more than it returned. Company-wide cost targets and the product's usage targets were pointing in opposite directions. Now I check with the team and leadership throughout a project that company metrics and product goals still match.",
       ],
       media: [
         {
@@ -220,7 +220,7 @@ export const zigzagCases: Record<Locale, ZigzagCase[]> = {
         { label: "Repeat-purchase rate", value: "2.8% → 5.8%" },
       ],
       lesson: [
-        "Collaboration starts by aligning on the product's purpose, background, and impact. With display and backend split across teams, priorities differ, and that gap shows up directly in quality and timeline. I use a weekly sync to share target metrics and rollout plans, and to stay in sync with makers on how much the product matters.",
+        "Display and backend sat in separate teams, so their priorities differed, and that gap showed up in quality and timeline. I shared the product's purpose, background, and impact first, then used a weekly meeting to share target metrics and rollout plans and agree on priorities with makers.",
       ],
       media: [
         {
@@ -247,8 +247,8 @@ export const zigzagCases: Record<Locale, ZigzagCase[]> = {
         },
       ],
       lesson: [
-        "A pricing feature that ships with a config error turns into cancelled orders, settlement correction, and compensation, fast. For two weeks post-launch, I tracked company-wide support keywords daily and reviewed them each morning with the team to catch issues early.",
-        "A database migration required a 1–2 hour write freeze, communicated in advance, but a missed cache/traffic test meant a same-day rollback of every affected feature and a three-week delay renegotiating the window. Even a \"purely technical\" risk is worth one more check with engineering before it ships.",
+        "A config error in a pricing feature leads to cancelled orders, settlement corrections, and compensation. For two weeks after launch, I tracked company-wide support keywords daily and reviewed them each morning with the team to catch issues early.",
+        "A database migration required a 1–2 hour write freeze, communicated in advance, but a missed cache/traffic test meant a same-day rollback of every affected feature and a three-week delay renegotiating the window. I learned to review technical risks with engineering one more time before release.",
       ],
       media: [
         {
@@ -279,7 +279,7 @@ export const zigzagCases: Record<Locale, ZigzagCase[]> = {
       resultsNote:
         "Caught buyers using deferred payment methods to lock in quantity ahead of checkout and shipped a fix the same day the campaign went live; surfaced issuance history and policy in the coupon wallet after a spike in \"this is just for traffic\" complaints as the coupon ran low.",
       lesson: [
-        "During the two-week Black Friday run, 100+ VOC threads on day one dropped to zero. Every morning I read the unfiltered VOC sheet myself, sorted each case by root cause — product policy, missing on-screen information, stability — and pushed same-day fixes with the team. Checking every day instead of putting it off is its own skill.",
+        "During the two-week Black Friday run, 100+ VOC threads on day one dropped to zero. Every morning I read the unfiltered VOC sheet myself, sorted each case by root cause (product policy, missing on-screen information, or stability), and pushed same-day fixes with the team. I learned that checking VOC every day helps the team respond fast.",
       ],
       media: [
         {
@@ -303,7 +303,7 @@ export const zigzagCases: Record<Locale, ZigzagCase[]> = {
         "**주문 성공률 95% → 75% 하락:** 선정과 주문 사이에서 이탈이 발생하고 있었습니다. 셀러 재고가 먼저 소진되고 유저가 직접 주문해야 하는 구조라, 모집 기간을 3일로 제한하고 선정 즉시 자동 주문되도록 바꿔 99%로 회복했습니다.",
         "**셀러 어뷰징:** 노출만을 목적으로 대량 신청 후 미배송하는 사례가 발생해 CS 클레임이 하루 최대 50건까지 올랐습니다. 미배송 페널티 포인트, 재고 소진 상품의 등록 차단, 셀러 참여 관리 어드민을 도입해 정상 수준으로 회복했습니다.",
         "**리뷰 작성일 지연:** 평균 10일 이상 소요되던 리뷰 작성을, 당첨 로직과 일단위 안내 프로세스를 도입해 평균 5일 이내로 단축했습니다.",
-        "서비스 정책 수립(고객 당첨 기준, 사이클별 스케쥴, 등록 상품 조건: 수량·배송·상품 속성 등), 주문-정산 정책 정의 및 담당 팀 커뮤니케이션, 운영 정책(셀러 페널티 포인트, 고객 페널티 등) 수립 및 법무·CS 담당자 커뮤니케이션도 담당했습니다.",
+        "서비스 정책 수립(고객 당첨 기준, 사이클별 스케줄, 등록 상품 조건: 수량, 배송, 상품 속성 등), 주문-정산 정책 정의 및 담당 팀 커뮤니케이션, 운영 정책(셀러 페널티 포인트, 고객 페널티 등) 수립 및 법무, CS 담당자 커뮤니케이션도 담당했습니다.",
       ],
       results: [
         { label: "상품 제공 수 (주평균)", value: "200개 → 1,600개" },
@@ -315,7 +315,7 @@ export const zigzagCases: Record<Locale, ZigzagCase[]> = {
         { label: "운영 인력", value: "조직당 5명 이상 → 0명" },
       ],
       lesson: [
-        "제품 완성도는 한 번의 출시가 아니라 사용자·지표 기반 이터레이션에서 나옵니다. 완벽하게 내놓는 것보다 빠르게 내고 반복해서 고치는 쪽을 택했고, 그 결과 광고 인플루언서 협찬과 사내 직원 타깃으로 확장할 수 있었습니다.",
+        "출시 후 사용자 반응과 지표를 보며 반복해서 개선했습니다. 완벽하게 내놓기보다 빠르게 출시하고 고치는 방식을 택했고, 그 결과 광고 인플루언서 협찬과 사내 직원 대상으로까지 확장할 수 있었습니다.",
       ],
       media: [
         {
@@ -349,7 +349,7 @@ export const zigzagCases: Record<Locale, ZigzagCase[]> = {
         "**가설:** 결제 전 혜택을 체감시키는 UI가 추가 구매를 유도할 것이다.",
       ],
       action: [
-        "실험을 기획했습니다: 추천 쿠폰 정의와 노출 정보(차액, 추가 할인 정보, 추천 상품군), 퍼널을 설계하고, UI와 추천 로직(랭킹 기반 vs 유저 선호도 기반)을 교차한 2x2 요인 실험으로 각 요소의 효과를 분리해 winner를 도출했고, 상품·스토어 선호도와 구매 이력 등 행동 데이터로 선호도 가중치를 최적화했습니다. 성공 지표(실험군 평균 구매액, 개수, 상품 추가량) 및 가드레일 지표를 모니터링하며 데이터팀과 실험 유의성, 기간 등 세부 운영 요소를 조율했고, MD팀과의 협의를 통해 기획전 기간과 쿠폰을 실험 변수로 활용할 수 있도록 확장했습니다.",
+        "실험을 기획했습니다: 추천 쿠폰 정의와 노출 정보(차액, 추가 할인 정보, 추천 상품군), 퍼널을 설계하고, UI와 추천 로직(랭킹 기반 vs 유저 선호도 기반)을 교차한 2x2 요인 실험으로 각 요소의 효과를 분리해 winner를 도출했고, 상품과 스토어 선호도와 구매 이력 등 행동 데이터로 선호도 가중치를 최적화했습니다. 성공 지표(실험군 평균 구매액, 개수, 상품 추가량) 및 가드레일 지표를 모니터링하며 데이터팀과 실험 유의성, 기간 등 세부 운영 요소를 조율했고, MD팀과의 협의를 통해 기획전 기간과 쿠폰을 실험 변수로 활용할 수 있도록 확장했습니다.",
         "실험 기간을 연장해 반복 운영한 결과, 금액 최적화 UI는 소규모 기획전 기간에만 유효하다는 점을 도출했습니다. 상시 노출 대신 기획전 단위로 켜고 끌 수 있도록 기능을 스위치 구조로 피벗했습니다.",
       ],
       results: [
@@ -359,9 +359,9 @@ export const zigzagCases: Record<Locale, ZigzagCase[]> = {
         { label: "쿠폰 비용 대비 결제액 상승", value: "순증가" },
       ],
       resultsNote:
-        "최초 정보 소구·동기 부여 부족으로 CTR은 낮은 편이었으나, 실험군 쿠폰 비용 상승폭(건당 평균 1천원) 대비 건당 결제액 상승폭(건당 평균 2천원)이 우세했습니다.",
+        "초기 정보 소구와 동기 부여가 부족해 CTR은 낮은 편이었으나, 실험군 쿠폰 비용 상승폭(건당 평균 1천원) 대비 건당 결제액 상승폭(건당 평균 2천원)이 우세했습니다.",
       lesson: [
-        "메이커의 공감이 실험 속도와 완성도를 좌우합니다. 결제 사용성을 우려한 메이커를 설득하는 데 시간이 들면서 최종 UX는 초기 구상보다 소극적으로 구현됐고, 쿠폰 비용이라는 통제 밖 변수 때문에 상시 노출로는 확대하지 못했습니다. 이후로는 빌드에 들어가기 전에 통제할 수 없는 요소를 가드레일로 정리하고 메이커의 공감을 먼저 얻습니다.",
+        "결제 사용성을 우려한 메이커를 설득하는 데 시간이 들면서, 최종 UX는 초기 구상보다 소극적으로 구현됐습니다. 쿠폰 비용이라는 통제 밖 변수 때문에 상시 노출로도 확대하지 못했습니다. 이후로는 빌드에 들어가기 전에 통제할 수 없는 요소를 가드레일로 정리하고, 메이커와 먼저 방향을 맞춥니다.",
       ],
       media: [
         {
@@ -378,12 +378,12 @@ export const zigzagCases: Record<Locale, ZigzagCase[]> = {
         "5년간 누적된 레거시 어드민과 신규 기능 추가의 반복으로 복잡도와 오발급 사례가 증가했습니다. 월 20건 이상의 오발급을 발급 후 취소와 회수로 대응하고 있어, 최대 1억 원의 비용과 CS 대응, 제품팀 운영 비용이 매번 발생했습니다.",
       ],
       action: [
-        "발급 담당 60명 전원을 인터뷰하고 모더레이팅해 실제 쿠폰 발급-승인 업무 과정을 확인하고 문제를 정의한 뒤, 어드민을 다시 설계했습니다: 적용 대상별 검수 절차와 빠른 승인 경로 신설, 사업 용어와 노출 위계를 실제 업무 언어에 맞춰 개선했습니다. 셀러 플랫폼 조직(BE, FE, PD)과 협업해 일정·QA·배포까지 프로젝트를 전체 리딩했고, 전사 세션을 열어 사업 조직 전체에 신규 개편 사항과 이전 데이터, 업무 처리 방법을 안내했습니다.",
+        "발급 담당 60명 전원을 인터뷰하고 모더레이팅해 실제 쿠폰 발급-승인 업무 과정을 확인하고 문제를 정의한 뒤, 어드민을 다시 설계했습니다: 적용 대상별 검수 절차와 빠른 승인 경로 신설, 사업 용어와 노출 위계를 실제 업무 언어에 맞춰 개선했습니다. 셀러 플랫폼 조직(BE, FE, PD)과 협업해 일정, QA, 배포까지 프로젝트를 전체 리딩했고, 전사 세션을 열어 사업 조직 전체에 신규 개편 사항과 이전 데이터, 업무 처리 방법을 안내했습니다.",
       ],
       results: [{ label: "오발행 비중", value: "−90%" }],
       resultsNote: "MD, 재무, 제품팀의 리소스를 절감했습니다.",
       lesson: [
-        "쿠폰 생성 전·중·후의 셀러·AMD 업무를 모두 알고 있었기 때문에 프로세스를 빠르게 확립할 수 있었습니다. 가설이 아니라 현장을 보고 만든 어드민이 사용자의 업무 효율로 이어집니다. 지금도 사용자를 직접 찾아갑니다.",
+        "쿠폰 생성 전, 중, 후의 셀러와 AMD 업무를 모두 알고 있었기 때문에 프로세스를 빠르게 확립할 수 있었습니다. 실제 업무 현장을 보고 설계한 어드민이 사용자의 업무 효율로 이어졌고, 지금도 사용자를 직접 찾아가 확인합니다.",
       ],
       media: [
         {
@@ -394,7 +394,7 @@ export const zigzagCases: Record<Locale, ZigzagCase[]> = {
         {
           src: "/images/zigzag/approval-2.png",
           alt: "개편 후 쿠폰 생성-조회-승인 어드민",
-          caption: "개편 후: 생성·조회·승인을 하나의 플로우로",
+          caption: "개편 후: 생성, 조회, 승인을 하나의 플로우로",
         },
       ],
     },
@@ -419,7 +419,7 @@ export const zigzagCases: Record<Locale, ZigzagCase[]> = {
         },
       ],
       lesson: [
-        "이미 있는 기능을 작동하게 만드는 일은 새로 만드는 것과 다른 접근이 필요합니다. 반응할 수 있는 15%로 좁혀 가설을 세우고, 결과로 확인했습니다.",
+        "이미 배포된 기능을 개선할 때는 행동이 바뀔 수 있는 대상을 먼저 정하는 것이 중요했습니다. 반응할 수 있는 상위 15% 유저로 범위를 좁혀 가설을 세우고, 참여율과 리텐션으로 결과를 확인했습니다.",
       ],
       media: [],
     },
@@ -432,14 +432,14 @@ export const zigzagCases: Record<Locale, ZigzagCase[]> = {
         "**가설:** 1차 쿠폰 위에 2차 쿠폰을 중복 적용할 수 있게 하면 가격 경쟁력을 강화하고 주문당 결제 금액을 향상시킬 수 있다.",
       ],
       action: [
-        "중복 쿠폰의 발행-노출-적용-정산 퍼널을 설계하고 어드민팀과 함께 구현했습니다. MVP 배포 이후에도 PLP·PDP 내 쿠폰 다운로드 지점마다 가격·뱃지 표기와 예상 최저가 영역을 추가했고, 이벤트 기간 내 장바구니 상품 대상 쿠폰 적용 금액을 홈-기획전-PDP-장바구니에 게이지 바 UI로 전시했으며, 이후 프로모션에도 재사용할 수 있는 백오피스 어드민 기능으로 만들었습니다.",
+        "중복 쿠폰의 발행-노출-적용-정산 퍼널을 설계하고 어드민팀과 함께 구현했습니다. MVP 배포 이후에도 PLP, PDP 내 쿠폰 다운로드 지점마다 가격과 뱃지 표기, 예상 최저가 영역을 추가했고, 이벤트 기간 내 장바구니 상품 대상 쿠폰 적용 금액을 홈-기획전-PDP-장바구니에 게이지 바 UI로 전시했으며, 이후 프로모션에도 재사용할 수 있는 백오피스 어드민 기능으로 만들었습니다.",
       ],
       results: [
         { label: "주문 단가 (YoY)", value: "+20%" },
         { label: "평균 주문 상품 수", value: "2.3개 → 3.2개" },
       ],
       lesson: [
-        "후속 사용성 개선은 ABT에서 비용 손실이 확인돼 배포하지 못했습니다. 구조는 만들었지만 영향력은 넓히지 못한 셈인데, 전사의 비용 지표와 제품의 사용 지표가 서로 반대 방향을 향하고 있었습니다. 이후로는 전사 지표와 제품 목표의 정렬을 킥오프 때 한 번이 아니라 프로젝트 내내 팀·리더와 점검합니다.",
+        "후속 사용성 개선은 ABT에서 비용 손실이 확인돼 배포하지 못했습니다. 전사 비용 지표와 제품 사용 지표가 서로 반대 방향을 향하고 있었기 때문입니다. 이후로는 킥오프 이후에도 프로젝트 내내 전사 지표와 제품 목표가 맞는지 팀, 리더와 함께 점검합니다.",
       ],
       media: [
         {
@@ -457,7 +457,7 @@ export const zigzagCases: Record<Locale, ZigzagCase[]> = {
         "**가설:** 첫구매 유저 전용 할인가를 조건부로 노출하고 운영 기능을 제공하면 첫 구매 전환율이 향상될 것이다.",
       ],
       action: [
-        "핵심 퍼널과 정책(노출-결제-주문-클레임)을 정의하고, 정산·환급 영향도를 설계했습니다: 프로모션 가격 판매 시 셀러 부담 수준이 이벤트 상품 셀렉션에 영향을 주고, 수수료율 과소 집계가 매출 과소 반영으로 이어질 수 있어 플랫폼이 할인 비용을 부담하도록 가격 타입과 정산 구조를 새로 설계했습니다. 유저 세그먼트별 로그 샘플링으로 홈 > 이벤트 페이지 > 상품 상세 > 장바구니 > 주문서 퍼널의 우선순위를 정하고, 관여도 낮은 화면은 MVP에서 제외해 인앱 푸시로 대체했으며, 5개 제품팀(전시, 주문, 클레임, 정산, 사업/CS 정책)에 걸쳐 프로젝트를 리딩했습니다.",
+        "핵심 퍼널과 정책(노출-결제-주문-클레임)을 정의하고, 정산과 환급 영향도를 설계했습니다: 프로모션 가격 판매 시 셀러 부담 수준이 이벤트 상품 셀렉션에 영향을 주고, 수수료율 과소 집계가 매출 과소 반영으로 이어질 수 있어 플랫폼이 할인 비용을 부담하도록 가격 타입과 정산 구조를 새로 설계했습니다. 유저 세그먼트별 로그 샘플링으로 홈 > 이벤트 페이지 > 상품 상세 > 장바구니 > 주문서 퍼널의 우선순위를 정하고, 관여도 낮은 화면은 MVP에서 제외해 인앱 푸시로 대체했으며, 5개 제품팀(전시, 주문, 클레임, 정산, 사업/CS 정책)에 걸쳐 프로젝트를 리딩했습니다.",
       ],
       results: [
         { label: "월평균 신규 구매 고객 수 (YoY)", value: "+40%" },
@@ -465,7 +465,7 @@ export const zigzagCases: Record<Locale, ZigzagCase[]> = {
         { label: "재구매 비중", value: "2.8% → 5.8%" },
       ],
       lesson: [
-        "협업은 제품의 목적과 배경, 영향도에 대한 이해를 맞추는 데서 시작합니다. 전시와 백엔드가 분리된 조직이라 팀별 우선순위가 다르고, 그 차이가 완성도와 일정에 그대로 나타납니다. Weekly 미팅에서 기대 지표와 운영 방안을 공유하며 메이커와 제품 중요도를 싱크하기 위해 노력합니다.",
+        "전시와 백엔드가 분리된 조직이라 팀별 우선순위가 달랐고, 그 차이가 완성도와 일정에 그대로 나타났습니다. 그래서 제품의 목적과 배경, 영향도를 먼저 공유하고, Weekly 미팅에서 기대 지표와 운영 방안을 나누며 메이커와 제품 우선순위를 맞췄습니다.",
       ],
       media: [
         {
@@ -482,7 +482,7 @@ export const zigzagCases: Record<Locale, ZigzagCase[]> = {
         "지그재그는 셀러 자사몰 상품 연동으로 시작된 비즈니스 모델로, 일반 상품의 50%가 이 구조입니다. 할인 금액을 기입하면 자사몰 가격 변동 시 이중 할인이 발생해 기대 이하 가격에 판매되는 문제, 그리고 상품 중심 구조라 동일 할인액이 전체 옵션에 적용돼 옵션별 기본 판매가를 일일이 조정해야 하는 문제가 있었습니다. 앱 내 할인가를 유연하게 설정하면서도 자사몰 가격 변동과 독립적으로 동작하는 기본 가격 구조가 필요했습니다.",
       ],
       action: [
-        "프로젝트 시행 일정 관리와 내부 사용자 커뮤니케이션을 주도했고, 전시-셀러 어드민을 일괄 기획했습니다. 미전시·품절 상태 옵션이 판매가로 노출되어 일부 셀러가 어뷰징하는 사례가 있어, 대표 노출가격에서 예외 처리할 수 있도록 보완했습니다. 셀러 어드민에서 할인 등록 시 금액 차감 방식, 산식, 데이터 중지·수정·삭제·조회 동작과 노출 화면을 기획했습니다. 90% 이상의 셀러가 활용하는 데이터이자 정산 연동 화면(기획전 가격 예약, 아울렛 판매가)이라 카테고리별 MD·PM·운영 센터를 대상으로 세션을 열어 변경 정책을 안내하고 FAQ와 설정 예시를 문서화했습니다.",
+        "프로젝트 시행 일정 관리와 내부 사용자 커뮤니케이션을 주도했고, 전시-셀러 어드민을 일괄 기획했습니다. 미전시, 품절 상태 옵션이 판매가로 노출되어 일부 셀러가 어뷰징하는 사례가 있어, 대표 노출가격에서 예외 처리할 수 있도록 보완했습니다. 셀러 어드민에서 할인 등록 시 금액 차감 방식, 산식, 데이터 중지, 수정, 삭제, 조회 동작과 노출 화면을 기획했습니다. 90% 이상의 셀러가 활용하는 데이터이자 정산 연동 화면(기획전 가격 예약, 아울렛 판매가)이라 카테고리별 MD, PM, 운영 센터를 대상으로 세션을 열어 변경 정책을 안내하고 FAQ와 설정 예시를 문서화했습니다.",
       ],
       results: [
         { label: "경쟁사 대비 할인율 열위", value: "해소" },
@@ -490,7 +490,7 @@ export const zigzagCases: Record<Locale, ZigzagCase[]> = {
       ],
       lesson: [
         "가격 기능은 설정 오류 시 주문 취소 → 정산 보정 → 보상 운영으로 이어지는 문제입니다. 배포 후 2주간 전사 채널 키워드를 매일 확인하고 오전 미팅으로 팀에 공유해 해결 필요건을 빠르게 식별했습니다.",
-        "데이터 DB 이관을 위해 1-2시간 쓰기 제한을 사전 공지했는데, 캐시 트래픽 테스트가 누락돼 배포 당일 영향 서비스의 기능을 전부 롤백하고 재협의로 3주가 밀렸습니다. '순수 기술적인' 리스크라도 배포 전에 개발자와 한 번 더 점검하는 습관의 필요성을 배웠습니다.",
+        "데이터 DB 이관을 위해 1-2시간 쓰기 제한을 사전 공지했는데, 캐시 트래픽 테스트가 누락돼 배포 당일 영향 서비스의 기능을 전부 롤백하고 재협의로 3주가 밀렸습니다. 기술 영역의 리스크라도 배포 전에 개발자와 한 번 더 점검해야 한다는 것을 배웠습니다.",
       ],
       media: [
         {
@@ -519,9 +519,9 @@ export const zigzagCases: Record<Locale, ZigzagCase[]> = {
         { label: "발급 선착순 대비", value: "+50%p" },
       ],
       resultsNote:
-        "후불 결제 수단(무통장, 편의점)으로 수량을 선점하는 케이스를 확인해 이벤트 당일 반영했고, 쿠폰 소진 속도로 인한 '트래픽용 운영' 클레임이 누적되자 쿠폰함과 쿠폰 정책 내역에 발급 이력·정책을 노출해 즉각 대응했습니다.",
+        "후불 결제 수단(무통장, 편의점)으로 수량을 선점하는 케이스를 확인해 이벤트 당일 반영했고, 쿠폰 소진 속도로 인한 '트래픽용 운영' 클레임이 누적되자 쿠폰함과 쿠폰 정책 내역에 발급 이력과 정책을 노출해 즉각 대응했습니다.",
       lesson: [
-        "블랙 프라이데이 2주 동안 초기 100건 이상이던 VOC를 0건까지 낮췄습니다. 매일 아침 정제되지 않은 VOC 시트를 직접 읽고 원인을 제품 정책·화면 정보 부족·안정성으로 나눈 뒤, 일단위로 팀에 공유하고 수정했습니다. 미루지 않고 매일 확인하는 것 자체가 역량이라는 걸 배웠습니다.",
+        "블랙 프라이데이 2주 동안 초기 100건 이상이던 VOC를 0건까지 낮췄습니다. 매일 아침 정제되지 않은 VOC 시트를 직접 읽고 원인을 제품 정책, 화면 정보 부족, 안정성으로 나눈 뒤, 일 단위로 팀에 공유하고 수정했습니다. VOC를 미루지 않고 매일 확인하는 습관이 빠른 대응으로 이어진다는 것을 배웠습니다.",
       ],
       media: [
         {

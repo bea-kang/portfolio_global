@@ -135,7 +135,7 @@ export const piyonna: Record<Locale, PiyonnaContent> = {
     ],
     lessonLabel: "Lesson learned",
     lesson: [
-      "Spotting the grey zones on the way to launch and working through them myself is what shrank the line around my own job. AI keeps widening what a single PM can cover, so when the product's goal needs it, I would rather execute across that line than stop at it.",
+      "On the way to launch, I looked for grey zones with no clear owner and handled them myself. AI lets a PM cover more work than before, so when the product goal needs something done, I act on it first instead of waiting for roles to be sorted out.",
     ],
     liveCta: "Visit piyonna.com ↗",
   },
@@ -144,7 +144,7 @@ export const piyonna: Record<Locale, PiyonnaContent> = {
     title: "프랑스 K뷰티 플랫폼 런칭",
     meta: "Product Owner · 2025.12–2026.03",
     intro:
-      "지그재그에 입점한 뷰티 브랜드를 프랑스 고객에게 매입 판매하는 신사업으로, 시장·타겟 고객·제품 구조를 0부터 정의해 3개월 안에 런칭했습니다. AI를 통한 리서치, 운영 사이트 구축, 데이터 스크래핑 등 PM의 역할을 적극적으로 확장하며 일했습니다.",
+      "지그재그에 입점한 뷰티 브랜드 상품을 매입해 프랑스 고객에게 판매하는 신사업입니다. 시장, 타깃 고객, 제품 구조를 0부터 정의해 3개월 안에 런칭했습니다. AI를 활용한 리서치, 운영 사이트 구축, 데이터 스크래핑까지 PM의 역할을 넓혀 일했습니다.",
     sections: [
       {
         title: "배경",
@@ -163,7 +163,7 @@ export const piyonna: Record<Locale, PiyonnaContent> = {
               {
                 text: "프랑스 소비자 5명 인터뷰를 통해 must have를 도출하고 집중했습니다.",
                 sub: [
-                  "현지의 K뷰티·해외 상품 인식 및 구매 여정 → PDP 후킹",
+                  "현지의 K뷰티와 해외 상품 인식, 구매 여정 → PDP 후킹",
                   "현지의 구매 의사결정 영향 요인 → 상품 사입 및 가격 최적화 구현",
                 ],
               },
@@ -179,13 +179,13 @@ export const piyonna: Record<Locale, PiyonnaContent> = {
               {
                 text: "**실제 한국인이 쓰는 제품을 증명한다.**",
                 sub: [
-                  "프랑스 소비자는 진짜 현지인이 사용하는, 인기 있는 제품인가를 증명하기 원했습니다. 지그재그에 축적된 사용자 리뷰를 가공해 PDP 후킹 포인트로 활용했습니다.",
+                  "프랑스 소비자는 한국 사람들이 실제로 많이 쓰는 제품인지 확인하고 싶어 했습니다. 지그재그에 쌓인 사용자 리뷰를 가공해 PDP 후킹 포인트로 활용했습니다.",
                 ],
               },
               {
                 text: "**경쟁사보다 가격 우위를 점한다.**",
                 sub: [
-                  "현지 상품 대비 비싼 가격과 배송비로 가격 민감도가 높았습니다. 경쟁사 대비 저렴한 판매가를 만드는 전략을 취했습니다.",
+                  "현지 상품 대비 비싼 가격과 배송비로 가격 민감도가 높았습니다. 그래서 경쟁사보다 낮은 판매가를 목표로 잡았습니다.",
                 ],
               },
             ],
@@ -200,7 +200,7 @@ export const piyonna: Record<Locale, PiyonnaContent> = {
               {
                 src: "/images/piyonna/pdp-price.jpg",
                 alt: "피어나 PDP 가격 영역: 피어나와 프랑스·해외 타 사이트 판매가 비교",
-                caption: "가격 영역: 프랑스·해외 타 사이트 대비 판매가 비교",
+                caption: "가격 영역: 프랑스와 해외 타 사이트 대비 판매가 비교",
               },
             ],
           },
@@ -210,20 +210,20 @@ export const piyonna: Record<Locale, PiyonnaContent> = {
         title: "액션 2: 그레이존은 AI로 해결했습니다",
         blocks: [
           {
-            p: "런칭 속도를 높이고 운영 부담을 줄이기 위해 클로드 코드로 직접 구현했습니다.",
+            p: "런칭 속도를 높이고 운영 부담을 줄이기 위해 필요한 도구를 Claude Code로 직접 만들었습니다.",
           },
           {
             ul: [
               {
-                text: "**경쟁사 가격·카테고리 스크래핑 및 리포팅 지원**",
+                text: "**경쟁사 가격, 카테고리 스크래핑과 리포팅 지원**",
                 sub: [
-                  "경쟁사 상품·가격을 자동 스크랩해 MD팀에 전달했고, 상품 사입과 카테고리 구성에 활용했습니다.",
+                  "경쟁사 상품과 가격을 자동으로 수집해 MD팀에 전달했고, 상품 사입과 카테고리 구성에 활용했습니다.",
                 ],
               },
               {
                 text: "**리뷰 데이터 현지화 파이프라인 구축**",
                 sub: [
-                  "지그재그 리뷰 데이터 추출, 프롬프팅·가공, 노출, 로컬라이제이션 검수를 운영하는 페이지를 구축하고 팀 내 공유했습니다.",
+                  "지그재그 리뷰 데이터 추출, 프롬프팅과 가공, 노출, 현지화 검수를 한 곳에서 운영하는 페이지를 만들어 팀과 공유했습니다.",
                 ],
               },
             ],
@@ -241,7 +241,7 @@ export const piyonna: Record<Locale, PiyonnaContent> = {
     ],
     lessonLabel: "레슨런",
     lesson: [
-      "PM으로서 런칭까지의 그레이존을 먼저 인식하고 직접 실행하면서, 업무의 경계를 줄여 나간 경험입니다. AI 기술과 함께 PM의 커버리지도 확장되는 만큼, 프로덕트의 목표를 위해 경계 없이 빠르게 실행하겠습니다.",
+      "런칭까지 담당자가 명확하지 않은 그레이존을 먼저 찾아 직접 실행했습니다. AI로 PM이 직접 다룰 수 있는 업무가 늘어난 만큼, 제품 목표에 필요한 일이라면 역할을 나누기 전에 먼저 실행하겠습니다.",
     ],
     liveCta: "piyonna.com 방문하기 ↗",
   },

@@ -39,11 +39,11 @@ export const sideCases: Record<Locale, ZigzagCase[]> = {
       ],
       resultsAsText: true,
       demoFrames: [
-        { label: "Landing A — full", src: "https://lash-tryon.fly.dev/main?v=a" },
-        { label: "Landing B — short", src: "https://lash-tryon.fly.dev/main?v=b" },
+        { label: "Landing A: full", src: "https://lash-tryon.fly.dev/main?v=a" },
+        { label: "Landing B: short", src: "https://lash-tryon.fly.dev/main?v=b" },
       ],
       lesson: [
-        "AI let me cover research, code, scoring, and content on my own, but what decided the product was what to leave out. The MVP settled once I cut the generative capture, the part I had worked hardest on, for privacy and speed. Now I keep a weekly decision log, including reversed decisions and why.",
+        "AI let me handle research, code, scoring, and content on my own, but the MVP scope came from deciding what to leave out. I cut the generative capture feature, the part I had worked on most, because of privacy and speed. Now I keep a weekly decision log, including reversed decisions and the reasons.",
       ],
       media: [],
     },
@@ -67,7 +67,7 @@ export const sideCases: Record<Locale, ZigzagCase[]> = {
       ],
       resultsNote: "This is an all-content account snapshot, not an ad-specific result. The first paid-ad snapshot was separate: CA$7.12 of CA$30 spent and 85 profile visits at CA$0.08 each. The 30-day profile visits and follows are period totals, not ad-attributed conversions. Purchase intent and sales have not been confirmed.",
       lesson: [
-        "One ad cannot prove market demand. I separate awareness, profile visits, follows, and purchase intent rather than treating them as the same signal. I use the first ad as a baseline, keep the creative constant for the next audience test, then vary one creative element at a time. This gives each round a clear question and helps me build an evidence-based creative evaluator for the SaaS workflow.",
+        "One ad cannot prove market demand. I track awareness, profile visits, follows, and purchase intent as separate signals. I use the first ad as a baseline, keep the creative constant for the next audience test, then vary one creative element at a time. This gives each round a clear question and helps me build an evidence-based creative evaluator for the SaaS workflow.",
       ],
       media: [
         {
@@ -125,7 +125,7 @@ export const sideCases: Record<Locale, ZigzagCase[]> = {
         { label: "Field rollout", value: "City-approved guide at stations" },
       ],
       lesson: [
-        "Sometimes the point where users drop off sits outside what you can change in the product. Without access to the app, a printed guide at the station still reached the people who were stuck.",
+        "I could not change the app itself, but a printed guide at the rental stations still reached the people who were stuck.",
       ],
       media: [
         {
@@ -160,11 +160,11 @@ export const sideCases: Record<Locale, ZigzagCase[]> = {
       background: [
         "속눈썹 연장은 고객에 따라 같은 디자인도 시술 결과 차이가 큽니다. 이에 예약 직전 이탈 또는 실제 상담시 디자인이 변경되는 경우가 많고, 상담 시간, 재시술 등 비용이 추가되는 구조입니다.",
         "방문 전에 샵의 디자인 포트폴리오를 라이브로 확인해보고, 예약할 수 있는 서비스를 빌딩했습니다.",
-        "**가설:** 소비자가 자신의 눈에 샵별 디자인을 라이브로 확인할 수 있는 경우 예약 전 이탈이 줄고, 샵 사장님은 상담·클레임 비용을 절약할 수 있다. 해당 기능을 SNS 바이오에 연동시키고 월 요금 등 사용 요금으로 수익화한다.",
+        "**가설:** 소비자가 자신의 눈에 샵별 디자인을 라이브로 확인할 수 있는 경우 예약 전 이탈이 줄고, 샵 사장님은 상담과 클레임 비용을 절약할 수 있다. 해당 기능을 SNS 바이오에 연동시키고 월 요금 등 사용 요금으로 수익화한다.",
       ],
       action: [
-        "**1. 최초 설계:** 리서치(국내·일본·대만), 비용·로드맵, MVP 및 마케팅 계획을 정리하고 에이전트를 생성하여 유사 서비스를 리서치, 방향 수정이 필요한 경우 인지할 수 있도록 설계했습니다.",
-        "**2. live 품질 검증:** 화면 개발 전 렌더링 3방식(파라미터 렌더링, 생성형 합성, 레퍼런스 속눈썹 픽셀 이식)을 만들어 비교했습니다. 모델 심사(길이·분포·질감·밀도·실제감)를 자동화하고 AI별 결과값을 비교했습니다.",
+        "**1. 최초 설계:** 국내, 일본, 대만 시장 리서치와 비용, 로드맵, MVP, 마케팅 계획을 정리했습니다. 유사 서비스를 계속 리서치하는 에이전트를 만들어, 방향 수정이 필요한 시점을 알 수 있도록 설계했습니다.",
+        "**2. live 품질 검증:** 화면 개발 전 렌더링 3방식(파라미터 렌더링, 생성형 합성, 레퍼런스 속눈썹 픽셀 이식)을 만들어 비교했습니다. 모델 심사(길이, 분포, 질감, 밀도, 실제감)를 자동화하고 AI별 결과값을 비교했습니다.",
         "**3. 프로토타이핑 및 프라이싱 설계:** Figma Make 연동을 통해 개발과 싱크하고 배포, 수정 중입니다. 뷰티샵 운영자의 수요 파악 전, AI 모델 사용 비용을 파악하고 최소 마진을 잡아 사용료를 책정했습니다. (14일 무료, 1개월 2만9천원)",
         "**4. 빌드 과정 콘텐츠:** 서비스 제작 과정을 숏폼으로 공유하고, 콘텐츠 반응을 다음 설명 주제에 반영했습니다.",
       ],
@@ -173,11 +173,11 @@ export const sideCases: Record<Locale, ZigzagCase[]> = {
       ],
       resultsAsText: true,
       demoFrames: [
-        { label: "랜딩 A — 풀 버전", src: "https://lash-tryon.fly.dev/main?v=a" },
-        { label: "랜딩 B — 숏 버전", src: "https://lash-tryon.fly.dev/main?v=b" },
+        { label: "랜딩 A: 풀 버전", src: "https://lash-tryon.fly.dev/main?v=a" },
+        { label: "랜딩 B: 숏 버전", src: "https://lash-tryon.fly.dev/main?v=b" },
       ],
       lesson: [
-        "AI로 리서치·개발·채점·콘텐츠를 혼자 커버할 수 있었지만, 제품을 결정한 건 무엇을 뺄지였습니다. 가장 공들인 생성형 캡처를 개인정보와 속도 기준으로 빼고 나서 MVP가 정리됐습니다. 지금은 매주 결정 로그를 남기고, 뒤집은 결정도 이유와 함께 기록합니다.",
+        "AI로 리서치, 개발, 채점, 콘텐츠까지 혼자 진행할 수 있었지만, MVP 범위는 무엇을 뺄지 정하면서 확정됐습니다. 가장 공들인 생성형 캡처 기능도 개인정보와 속도 기준에 맞지 않아 제외했습니다. 지금은 매주 결정 로그를 남기고, 번복한 결정도 이유와 함께 기록합니다.",
       ],
       media: [],
     },
@@ -188,10 +188,10 @@ export const sideCases: Record<Locale, ZigzagCase[]> = {
       background: [
         "밴쿠버에 머물며 한국 상품만 취급하는 매장이 새로 생기는 모습을 현장에서 봤습니다. 북미 시장에서 K-뷰티가 생각보다 가까이 있고 존재감도 크다는 점을 체감했습니다.",
         "개인적으로 관심 있는 속눈썹 분야에서도 한국식 래시 스타일의 수요가 있을지 궁금했습니다. PM으로 제품과 서비스를 기획해왔지만, 마케팅은 더 직접 경험을 쌓고 싶은 영역이었습니다.",
-        "AI 콘텐츠 테스트를 먼저 진행해 시장 반응을 확인하고, 그 결과를 바탕으로 모델·사진 생성 과정을 자동화해 앱·서비스 마케팅 전략에 적용하고자 시작했습니다.",
+        "AI 콘텐츠 테스트를 먼저 진행해 시장 반응을 확인하고, 그 결과를 바탕으로 모델과 사진 생성 과정을 자동화해 앱과 서비스 마케팅 전략에 적용하고자 시작했습니다.",
       ],
       action: [
-        "**1. 콘텐츠 계획:** Cat-Eye, Fairy, Doll 스타일의 눈 중심 AI 이미지를 바탕으로 5일 콘텐츠 계획을 세웠습니다. 모델과 눈 뜬 모습·감은 모습을 바꾸어 시안을 준비했고, 첫 성과 확인 시점에 피드 게시물 6개가 게시되어 있었습니다.",
+        "**1. 콘텐츠 계획:** Cat-Eye, Fairy, Doll 스타일의 눈 중심 AI 이미지를 바탕으로 5일 콘텐츠 계획을 세웠습니다. 모델과 눈 뜬 모습과 감은 모습을 바꾸어 시안을 준비했고, 첫 성과 확인 시점에 피드 게시물 6개가 게시되어 있었습니다.",
         "**2. 반복 광고 루프:** 광고별 지출, 집행 경과 시간, 도달, 조회, 프로필 방문, 팔로우, 타깃 구성을 기록합니다. 비슷한 경과 시점끼리 비교하고, 한 번에 한 변수만 바꾸어 다음 소재와 타깃 선택에 반영합니다. 계정 운영으로 마케팅을 직접 경험하고 크리에이티브 평가 모델에 필요한 신호를 모읍니다. SaaS 흐름이 완성되면 모델로 여러 소재를 만들고 비교해 효과가 확인된 패턴을 확장할 계획입니다.",
       ],
       results: [
@@ -201,7 +201,7 @@ export const sideCases: Record<Locale, ZigzagCase[]> = {
       ],
       resultsNote: "전체 콘텐츠의 30일 계정 스냅샷이며 개별 광고 성과가 아닙니다. 첫 유료 광고는 별도 중간 기록으로, CA$30 중 CA$7.12 집행과 프로필 방문 85회(회당 CA$0.08)를 확인했습니다. 30일 프로필 방문과 팔로우는 기간 합계이지 광고 귀속 전환이 아닙니다. 구매 의향이나 판매는 아직 확인되지 않았습니다.",
       lesson: [
-        "한 번의 광고로 시장 수요를 확정할 수는 없습니다. 인지, 프로필 방문, 팔로우, 구매 의향을 분리해 봅니다. 첫 광고를 기준점으로 삼고 다음 테스트는 소재를 유지한 채 타깃을 바꾸며, 이후에는 한 번에 한 소재 요소만 바꿔 비교합니다. 이렇게 쌓은 결과를 바탕으로 크리에이티브 평가 모델을 고도화하고 SaaS 이미지 제작·비교 흐름에 연결하고자 합니다.",
+        "한 번의 광고로 시장 수요를 확정할 수는 없습니다. 인지, 프로필 방문, 팔로우, 구매 의향을 분리해 봅니다. 첫 광고를 기준점으로 삼고 다음 테스트는 소재를 유지한 채 타깃을 바꾸며, 이후에는 한 번에 한 소재 요소만 바꿔 비교합니다. 이렇게 쌓은 결과를 바탕으로 크리에이티브 평가 모델을 고도화하고 SaaS 이미지 제작, 비교 흐름에 연결하고자 합니다.",
       ],
       media: [
         {
@@ -215,11 +215,11 @@ export const sideCases: Record<Locale, ZigzagCase[]> = {
       title: "스타킹 리패키징 펀딩",
       period: "2019–2020",
       background: [
-        "당시 스타킹 관련 절도·거래 범죄가 사회 문제로 떠올랐습니다. 스타킹에 대한 인식을 바꾸고 착용자에게 긍정적인 경험을 주고자, 제품을 새로 포장해 재판매하는 펀딩 프로젝트를 기획했습니다.",
+        "당시 스타킹 관련 절도와 거래 범죄가 사회 문제로 떠올랐습니다. 스타킹에 대한 인식을 바꾸고 착용자에게 긍정적인 경험을 주고자, 제품을 새로 포장해 재판매하는 펀딩 프로젝트를 기획했습니다.",
       ],
       action: [
         "**소싱:** 자본금은 50만 원이었는데, 생산 업체의 필수 발주 물량은 그 2배를 넘었습니다. 업체 대표님과 직접 협상해, 주 고객층인 20대 여성의 실제 착용 후기와 콘텐츠를 적극 만드는 조건으로 필수 물량의 50%만 발주할 수 있었습니다.",
-        "**판매:** 펀딩 플랫폼에서 홍보와 판매를 진행했고, 가격 책정·발송·CS까지 직접 맡았습니다.",
+        "**판매:** 펀딩 플랫폼에서 홍보와 판매를 진행했고, 가격 책정, 발송, CS까지 직접 맡았습니다.",
       ],
       results: [
         { label: "최소 발주량", value: "필수 물량의 50%로 협상" },
@@ -250,7 +250,7 @@ export const sideCases: Record<Locale, ZigzagCase[]> = {
         "앱 서비스가 보편화되면서, 앱이 익숙하지 않은 사람은 공공 서비스에서도 밀려날 수 있다고 봤습니다. 서울시 공공자전거는 대여부터 반납까지 앱을 거쳐야 했고, 50~60대의 실제 이용 상황을 들여다봤습니다.",
       ],
       action: [
-        "50~60대 100명을 대상으로 설문을 설계·진행해 이용률에 영향을 주는 요인을 파악했습니다. 신체 제약, 일반 자전거 이용 빈도, 이용 의사, 자전거 보유 여부 등 변수를 나눠 검증했습니다.",
+        "50~60대 100명을 대상으로 설문을 설계하고 진행해 이용률에 영향을 주는 요인을 파악했습니다. 신체 제약, 일반 자전거 이용 빈도, 이용 의사, 자전거 보유 여부 등 변수를 나눠 검증했습니다.",
         "이용을 막는 주된 원인은 자전거가 아니라 앱 서비스의 복잡도였습니다.",
         "앱 UI 개선안과 이용 안내서를 만들고, 서울시 담당 부서에 허가를 요청해 일부 대여소에 안내서를 비치했습니다.",
       ],
@@ -259,7 +259,7 @@ export const sideCases: Record<Locale, ZigzagCase[]> = {
         { label: "현장 적용", value: "서울시 허가 후 대여소 비치" },
       ],
       lesson: [
-        "사용자가 막히는 지점이 제품 바깥에 있을 때도 있습니다. 앱을 고칠 권한이 없어도, 대여소의 안내서처럼 사용자에게 닿을 수 있는 수단으로 문제를 줄일 수 있었습니다.",
+        "앱을 직접 고칠 권한이 없어도, 대여소 안내서처럼 사용자에게 닿을 수 있는 다른 수단으로 문제를 줄일 수 있었습니다.",
       ],
       media: [
         {
